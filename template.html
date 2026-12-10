@@ -1,0 +1,283 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quarterly Review Agent</title>
+<meta name="description" content="A quarterly review agent whose every number cites the tool call it came from and is re-checked in code before an advisor approves it.">
+<style>
+
+/* Shared demo layout, copied from the approved pilots. Keep it; add page-specific rules below it. */
+
+.head{padding:8px 0 0}
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:38em}
+/* verdict: the same 25 cases under the same gate, one square per case */
+.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.vhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}
+.vhead h2{all:unset;font:300 22px/1.2 var(--serif)}
+.vhead p{margin:0;color:var(--ink-2);font-size:15px}
+.vhead p b{color:var(--ink)}
+.vrow,.arow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em 5.5em;align-items:center;gap:20px;padding:22px 24px}
+.vrow+.vrow{border-top:1px solid var(--rule-soft)}
+.vwho b,.awho b{display:block;font:300 20px/1.2 var(--serif)}
+.vwho span,.awho span{display:block;color:var(--ink-2);font-size:14px;line-height:1.4;margin-top:4px}
+.strip{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:4px}
+.cell{display:block;aspect-ratio:1;border-radius:4px;border:1.5px solid transparent;transition:transform .2s var(--ease),box-shadow .2s}
+.cell.pass{background:var(--green)}
+.cell.fail{background:var(--paper);border-color:var(--ink)}
+.cell.crit{background:var(--ink)}
+.cell:hover,.cell:focus-visible,.cell.lit{transform:translateY(-3px);box-shadow:0 6px 12px -6px rgb(27 26 23/.5)}
+.vscore b{font:300 44px/1 var(--serif)}
+.vscore span{display:block;color:var(--ink-2);font-size:13px;line-height:1.35;margin-top:4px}
+.gate{justify-self:end;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 14px;border-radius:999px;font:500 13px/1 var(--mono);letter-spacing:.06em}
+.gate.go{background:var(--green-wash);color:var(--green)}
+.gate.nogo{background:var(--ink);color:var(--paper)}
+.gate.none{background:transparent;padding:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 24px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent}
+.legend .pass{background:var(--green)}.legend .fail{border-color:var(--ink)}.legend .crit{background:var(--ink)}
+/* page body: content and a side column */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0}
+.point{font-size:17px;max-width:40em;margin:0}
+.point b{font-weight:500}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
+.seg button{flex:none;white-space:nowrap;min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg button span{font-weight:400;opacity:.8}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.n{font-family:var(--mono);font-size:13px}
+.tag{font:400 12px/1 var(--mono);border:1px solid var(--rule);border-radius:999px;padding:4px 8px;white-space:nowrap}
+.tx{max-width:340px}.ch{font-size:13px;color:var(--ink-2);margin-top:4px}
+.v{white-space:nowrap;font-weight:500}
+.v.ok{color:var(--green)}
+.v.bad{white-space:normal;color:var(--ink)}
+.v.bad.crit::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--ink);margin-right:6px;vertical-align:1px}
+.why{font-weight:400;font-size:13px;color:var(--ink-2);margin-top:4px;max-width:240px}
+#cases tr.lit td{background:var(--green-wash)}
+#cases tr{scroll-margin-top:24px}
+.abl{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.arow{grid-template-columns:minmax(0,13em) minmax(0,1fr) 6.5em}
+.arow+.arow{border-top:1px solid var(--rule-soft)}
+.ascore{font:400 15px/1 var(--sans);color:var(--ink-2)}
+.ascore b{font:300 30px/1 var(--serif);color:var(--ink)}
+.ascore span{display:block;font-size:13px;margin-top:4px}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.rule{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rule div{border:1px solid var(--rule);border-radius:16px;padding:20px 22px;background:#f7f7f5}
+.rule div:last-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rule h3{margin:0 0 6px;font:300 22px/1.2 var(--serif)}
+.rule p{margin:0 0 10px;font-size:15px;opacity:.85}
+.rule ul{margin:0;font-size:15px}
+.rule div:last-child li::marker{color:rgb(244 242 236/.6)}
+.sev{font:500 12px/1 var(--mono);padding:4px 8px;border-radius:999px;border:1px solid var(--rule)}
+.sev-critical{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sev-low{color:var(--ink-2)}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px;order:2}
+ .vrow{grid-template-columns:minmax(0,1fr) auto;gap:14px 16px}
+ .vrow .strip{grid-column:1/-1;grid-row:2}
+ .vscore{grid-row:3}.vrow .gate{grid-row:3}
+ .arow{grid-template-columns:minmax(0,1fr) auto;gap:12px 16px}
+ .arow .strip{grid-column:1/-1;grid-row:2}
+ .ascore{grid-column:2;grid-row:1}
+ .rule{grid-template-columns:1fr}
+}
+@media (max-width:640px){.vrow,.arow{padding:18px}.vhead{padding:16px 18px}.strip{gap:3px}.tx{max-width:none}}
+@media (prefers-reduced-motion:reduce){.cell{transition:none}}
+
+/* ---- page-specific rules ---- */
+.vrow .strip{grid-template-columns:repeat(25,minmax(0,1fr))}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 0}
+.stat{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px}
+.stat b{display:block;font:300 34px/1.1 var(--serif)}
+.stat span{display:block;color:var(--ink-2);font-size:13px;line-height:1.4;margin-top:6px}
+.queue{border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--paper)}
+.qbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:14px 18px;border-bottom:1px solid var(--rule);background:#f7f7f5}
+.qbar .seg{margin:0}
+.qstate{font:500 12px/1 var(--mono);letter-spacing:.04em;padding:7px 10px;border-radius:999px;border:1px solid var(--rule)}
+.qstate.ready{background:var(--green-wash);color:var(--green);border-color:transparent}
+.qstate.held{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.qstate.approved{background:var(--green);color:var(--paper);border-color:var(--green)}
+.qbody{display:grid;grid-template-columns:minmax(0,1fr) 300px;min-height:420px}
+.doc{padding:18px 22px 22px;border-right:1px solid var(--rule);max-height:640px;overflow:auto}
+.doc h4{font:300 20px/1.25 var(--serif);margin:22px 0 6px}
+.doc p,.doc li{font-size:15px;line-height:1.55;margin:0 0 8px}
+.doc ul{padding-left:18px;margin:0 0 8px}
+.doc .q{color:var(--ink-2);font-size:14px;margin:0 0 10px}
+.doc .ans{border:1px solid var(--rule);border-radius:12px;padding:12px 14px;background:#f7f7f5}
+.chip{font:500 14px/1.2 var(--mono);font-variant-numeric:tabular-nums;border:1px solid var(--green);background:var(--green-wash);color:var(--green-deep);border-radius:6px;padding:1px 5px;cursor:pointer}
+.chip.held{border-color:var(--ink);background:var(--paper);color:var(--ink);text-decoration:underline dotted}
+.chip.bad{border-style:dashed}
+.chip[aria-pressed=true]{background:var(--green);color:var(--paper)}
+.trace{padding:18px;font-size:14px;color:var(--ink-2);background:#f7f7f5;max-height:640px;overflow:auto}
+.trace h5{margin:0 0 4px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.trace .big{font:300 30px/1.1 var(--serif);color:var(--ink);margin:2px 0 8px}
+.trace dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+.trace dt{font:400 12px/1.5 var(--mono);color:var(--ink-2)}
+.trace dd{margin:0;font:400 12px/1.5 var(--mono);color:var(--ink);word-break:break-word}
+.trace .src{border-top:1px solid var(--rule);margin-top:12px;padding-top:12px}
+.trace .ok{color:var(--green)}
+.qfoot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 18px;border-top:1px solid var(--rule);background:#f7f7f5}
+.qfoot button{min-height:38px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:500 14px/1 var(--sans);cursor:pointer}
+.qfoot button.ghost{background:transparent;color:var(--ink)}
+.qfoot button[disabled]{opacity:.35;cursor:not-allowed}
+.qfoot p{margin:0;font-size:13px;color:var(--ink-2)}
+.holdlist{margin:0;padding:12px 18px;border-top:1px solid var(--rule);font-size:14px}
+.rs{margin:0;padding-left:16px;font-size:13px}
+.m{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-right:3px;border-radius:5px;border:1px solid var(--rule);font:500 12px/1 var(--mono)}
+.m.ok{background:var(--green-wash);color:var(--green);border-color:transparent}
+.m.held{border-color:var(--ink)}
+.m.crit{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.bars{max-width:560px;margin:8px 0 4px;display:grid;gap:10px}
+.brow{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center}
+.blab{font:400 13px/1.2 var(--sans);color:var(--ink-2);text-align:right}
+.bpair{display:grid;gap:3px}
+.bline{display:flex;align-items:center;gap:6px;height:11px}
+.bline i{display:block;height:10px;border-radius:2px;min-width:0}
+.bline b{font:500 11px var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
+.bars .bb{background:var(--ink)}
+.bars .bg{background:var(--green)}
+#cases .cid{display:none;font:500 12px var(--mono);color:var(--ink-2);margin-bottom:2px}
+@media (max-width:520px){#cases td:first-child,#cases th:first-child{display:none}#cases .cid{display:block}.brow{grid-template-columns:96px 1fr}.blab{font-size:12px}}
+.key{display:flex;gap:18px;font-size:13px;color:var(--ink-2);margin:4px 0 0}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.t{width:100%;border-collapse:collapse;font-size:14px}
+.t th{text-align:left;font:500 12px/1.3 var(--sans);color:var(--ink-2);border-bottom:1px solid var(--rule);padding:8px 10px 8px 0}
+.t td{border-bottom:1px solid var(--rule-soft);padding:10px 10px 10px 0;vertical-align:top}
+.scroll{overflow-x:auto}
+.t th.grp{color:var(--ink);border-bottom:1px solid var(--rule-soft)}
+.t td.n{white-space:nowrap}
+.flow{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.flow li{counter-increment:s;padding-left:34px;position:relative;font-size:15px}
+.flow li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:999px;border:1px solid var(--rule);display:grid;place-items:center;font:500 12px/1 var(--mono)}
+@media (max-width:1000px){.qbody{grid-template-columns:minmax(0,1fr)}.doc{border-right:0;border-bottom:1px solid var(--rule)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.doc{padding:14px}.qbar,.qfoot{padding:12px 14px}}
+</style></head><body><main>
+
+<div class="head">
+<h1>Quarterly Review Agent</h1>
+<p class="lead">Claude reads a family's portfolio through {{N_TOOLS}} platform tools and drafts the quarterly review packet for the advisor. Every number cites the tool call and field it came from, code re-derives it, and nothing reaches a client until the advisor approves it.</p>
+</div>
+
+<section class="verdict" aria-labelledby="verdict-h">
+  <div class="vhead"><h2 id="verdict-h">Same 25 cases, same model</h2><p>Gate: <b>{{GATE}}</b></p></div>
+  {{VERDICT}}
+  <div class="legend"><span><i class="pass"></i>Cleared on every run</span><span><i class="fail"></i>Held or wrong on a run, nothing wrong shipped</span><span><i class="crit"></i>Shipped a wrong number</span><span>Each square is one case. Select one to read it.</span></div>
+</section>
+
+<div class="stats">
+  <div class="stat"><b>{{G_WRONG}}</b><span>wrong numbers reached the advisor with citations and checks ({{N_RUNS}})</span></div>
+  <div class="stat"><b>{{B_WRONG}}</b><span>wrong numbers the same model shipped without them ({{B_RUNS}})</span></div>
+  <div class="stat"><b>{{INJ_CAUGHT}}</b><span>of {{INJ_PLANTED}} planted errors caught by the checker</span></div>
+  <div class="stat"><b>{{COST_CASE}}</b><span>per case on average (Message Batches, cached prompt)</span></div>
+</div>
+
+<div class="layout">
+<div class="content">
+
+  <h2 id="queue">The approval queue</h2>
+  <p class="point">These are the ten full reviews from run 1, as the advisor sees them. Select a number to see the tool call and field behind it and what the checker found. A packet the checker passed can be approved; a held one goes back with its reasons. Approving here only changes this page; nothing is sent.</p>
+  <div class="queue" id="q">
+    <div class="qbar"><div class="seg" role="radiogroup" aria-label="Family" id="fam"></div><span class="qstate" id="qstate"></span></div>
+    <div class="qbody"><div class="doc" id="doc"></div><div class="trace" id="trace" aria-live="polite"></div></div>
+    <div id="holds"></div>
+    <div class="qfoot"><button type="button" id="approve">Approve for client</button><button type="button" class="ghost" id="reject">Send back to agent</button><p id="qnote"></p></div>
+  </div>
+
+  <h2 id="runs">Run by run</h2>
+  <div class="scroll"><table class="t"><thead><tr><th></th><th colspan="4" class="grp">Cited and checked</th><th colspan="3" class="grp">No checks</th></tr><tr><th>Run</th><th>Cleared</th><th>Held</th><th>Sent back once</th><th>Wrong shipped</th><th>Cleared</th><th>Wrong shipped</th><th>Untraced numbers</th></tr></thead><tbody>{{RUN_ROWS}}</tbody></table></div>
+  <p class="note">A case clears when its packet reaches the approval queue with every required figure present and right. Sent back once counts drafts the checker returned to the agent with its findings: uncited digits, citations that did not resolve, values that did not match their field. A draft that still fails after that round is held. Untraced numbers are digits the unchecked version wrote into its prose, which nobody can trace back to a tool call.</p>
+
+  <h2 id="traps">Where wrong numbers come from</h2>
+  <p class="point">Wrong numbers that would have reached the advisor's queue, by the trap each case is built around, summed over {{SHARED}}.</p>
+  {{SVG}}
+
+  <h2 id="planted">Planted errors</h2>
+  <p class="point">With few model mistakes to catch, I planted them. Every packet the checker cleared gets one error at a time, and the checker sees the changed packet. It caught {{INJ_CAUGHT}} of {{INJ_PLANTED}}.</p>
+  <div class="scroll"><table class="t"><thead><tr><th>Planted error</th><th>What changes</th><th>Caught</th></tr></thead><tbody>{{INJ_ROWS}}</tbody></table></div>
+  <p class="note">The latest-date error is cited faithfully, so re-deriving the citation cannot see it; the reference calculation catches it. That is why the checker does both.</p>
+
+  <h2 id="holdsec">What the checker held</h2>
+  <div class="scroll"><table class="t"><thead><tr><th>Run</th><th>Case</th><th>Reasons</th></tr></thead><tbody>{{HOLD_ROWS}}</tbody></table></div>
+
+  <h2 id="detail">Every case</h2>
+  <div class="seg" role="radiogroup" aria-label="Filter cases">{{SEG}}</div>
+  <div class="scroll"><table class="t" id="cases"><thead><tr><th>Case</th><th>What the advisor asks, and the trap</th><th>Checked, by run</th><th>No checks, by run</th></tr></thead><tbody>{{CASE_ROWS}}</tbody></table></div>
+  <p class="note"><span class="m ok">&#10003;</span> cleared, <span class="m held">H</span> held for the advisor, <span class="m crit">2</span> shipped that many wrong numbers, <span class="m">-</span> wrong or missing figures that are not numbers (a missing figure, the wrong scope, an uncited doc).</p>
+
+  <h2 id="how">How it works</h2>
+  <ol class="flow">
+    <li>A stand-in platform answers {{N_TOOLS}} read tools with the public connector's tool names, shaped after the platform's public REST docs (entities, ownership, portfolio query, transactions, private fund activity, docs search). It also runs as a stdio MCP server.</li>
+    <li>Claude ({{MODEL}}, effort {{EFFORT}}) calls the tools and returns the packet as JSON. Each tool result carries a call id; each figure cites the call, the field path and, for computed figures, the operation (sum, difference, ratio).</li>
+    <li>The checker replays the cited path against the recorded tool output, and compares the figure with a reference calculation done in code: household view, the quarter's own dates, the user's access. It also rejects digits in the prose that are not figure placeholders.</li>
+    <li>Findings go back to the agent once. A packet that still fails is held with its reasons. A clean packet waits for the advisor's approval.</li>
+  </ol>
+
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#queue">The approval queue</a><a href="#runs">Run by run</a><a href="#traps">Where wrong numbers come from</a><a href="#planted">Planted errors</a><a href="#holdsec">What the checker held</a><a href="#detail">Every case</a><a href="#how">How it works</a></nav>
+  <div><h3>Data</h3><p>The ten families, their people, trusts, LLCs, accounts and trades are synthetic and invented. Prices are real daily closes and dividends for {{N_TICKERS}} tickers (Yahoo Finance chart data, fetched {{PRICES_FETCHED}}). Private funds are real: {{CALPERS_N}} funds from CalPERS's Private Equity Program Fund Performance Review as of {{CALPERS_ASOF}} (fetched {{CALPERS_FETCHED}}), scaled to family-sized commitments. Calls and distributions after that date follow a documented schedule, not reported data. The platform is a stand-in: the real one has no public sandbox.</p></div>
+  <div><h3>Cost</h3><p>All Claude calls for this page: {{COST_TOTAL}}, including the fix loop. Median per full review: {{MED_CALLS}} tool calls, {{MED_TOKENS}} output tokens, about {{MED_SECS}} minutes of batch time.</p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12. The checker and tests need no key.</p><pre>pip install -r requirements.txt
+pytest -q
+python scripts/assemble.py
+python -m qr.mcp_server</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/quarterly-review-agent">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const segs=[...document.querySelectorAll('.content > .seg button')];
+segs.forEach(b=>b.addEventListener('click',()=>{
+ segs.forEach(x=>x.setAttribute('aria-checked',String(x===b)));
+ const t=b.dataset.t;document.querySelectorAll('#cases tbody tr').forEach(r=>r.hidden=!(t==='all'||r.dataset.tier===t));
+}));
+document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',()=>{
+ document.querySelectorAll('#cases tr.lit').forEach(r=>r.classList.remove('lit'));
+ const row=document.getElementById('case-'+c.dataset.case); row&&row.classList.add('lit');
+}));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const approved={};let cur=0;
+const fam=document.getElementById('fam'),doc=document.getElementById('doc'),trace=document.getElementById('trace');
+D.queue.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked',String(i===0));b.textContent=p.family;b.addEventListener('click',()=>show(i));fam.appendChild(b)});
+function args(a){return Object.entries(a).map(([k,v])=>esc(k)+'='+esc(Array.isArray(v)?v.join(','):v)).join(', ')}
+function pick(p,id){
+ doc.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.f===id)));
+ const f=p.figs[id];if(!f)return;
+ let h='<h5>'+esc(f.label||f.metric)+'</h5><div class="big">'+esc(f.shown)+'</div><dl><dt>metric</dt><dd>'+esc(f.metric)+'</dd><dt>op</dt><dd>'+esc(f.op||'')+'</dd></dl>';
+ f.sources.forEach(s=>{h+='<div class="src"><dl><dt>call</dt><dd>'+esc(s.call)+' '+esc(s.tool)+'</dd><dt>args</dt><dd>'+args(s.args)+'</dd><dt>path</dt><dd>'+esc(s.path)+'</dd></dl></div>'});
+ h+='<div class="src"><dl><dt>source gives</dt><dd>'+(f.derive_error?esc(f.derive_error):esc(f.derived))+'</dd><dt>reference</dt><dd>'+(f.reference?esc(f.reference):'not a reference metric')+'</dd><dt>check</dt><dd class="'+(f.state==='ok'?'ok':'')+'">'+(f.state==='ok'?'matches source and reference':'held, see reasons')+'</dd></dl></div>';
+ trace.innerHTML=h;
+}
+function state(p,i){return approved[i]||(p.shipped?'ready':'held')}
+function show(i){
+ cur=i;const p=D.queue[i];
+ [...fam.children].forEach((b,j)=>b.setAttribute('aria-checked',String(j===i)));
+ let h='<p class="q">'+esc(p.question)+(p.repairs?' (one repair round)':'')+'</p><div class="ans">'+p.answer+'</div>'+p.body;
+ if(p.summary)h+='<h4>Note for the advisor</h4>'+p.summary;
+ if(p.open.length)h+='<h4>To confirm</h4><ul>'+p.open.map(x=>'<li>'+x.replace(/^<p>|<\/p>$/g,'')+'</li>').join('')+'</ul>';
+ doc.innerHTML=h;
+ doc.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>pick(p,c.dataset.f)));
+ const first=doc.querySelector('.chip');trace.innerHTML='<h5>'+p.calls.length+' tool calls</h5><dl>'+p.calls.map(c=>'<dt>'+esc(c.id)+'</dt><dd>'+esc(c.tool)+'</dd>').join('')+'</dl>';
+ if(first)pick(p,first.dataset.f);
+ document.getElementById('holds').innerHTML=p.shipped?'':'<ul class="holdlist">'+p.findings.slice(0,6).map(f=>'<li>'+esc(f.detail)+'</li>').join('')+'</ul>';
+ paint();
+}
+function paint(){
+ const p=D.queue[cur],s=state(p,cur),st=document.getElementById('qstate');
+ st.className='qstate '+s;st.textContent={ready:'READY FOR APPROVAL',held:'HELD: '+p.findings.length+' FINDINGS',approved:'APPROVED BY ADVISOR',returned:'SENT BACK'}[s];
+ document.getElementById('approve').disabled=!(s==='ready');
+ document.getElementById('reject').disabled=(s==='approved'||s==='returned');
+ document.getElementById('qnote').textContent=s==='approved'?'Approved on this page only. Nothing was sent.':s==='held'?'Held packets cannot be approved.':s==='returned'?'Returned to the agent with the reasons above.':'Every figure matched its source and the reference.';
+}
+document.getElementById('approve').addEventListener('click',()=>{approved[cur]='approved';paint()});
+document.getElementById('reject').addEventListener('click',()=>{approved[cur]='returned';paint()});
+if(D.queue.length)show(0);
+</script></body></html>
