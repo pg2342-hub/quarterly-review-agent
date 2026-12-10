@@ -4195,6 +4195,58 @@
    "runs": {
     "run1": {
      "cases": {
+      "asof-dogwood": {
+       "batch_seconds": 534.9,
+       "case": "asof-dogwood",
+       "cost_usd": 0.0687,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 10,
+       "uncited_prose_numbers": 15,
+       "usage": {
+        "cache_creation_input_tokens": 8084,
+        "cache_read_input_tokens": 29182,
+        "input_tokens": 12,
+        "output_tokens": 3344
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "asof-linden": {
+       "batch_seconds": 779.2,
+       "case": "asof-linden",
+       "cost_usd": 0.0868,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 13,
+       "uncited_prose_numbers": 63,
+       "usage": {
+        "cache_creation_input_tokens": 10894,
+        "cache_read_input_tokens": 51835,
+        "input_tokens": 16,
+        "output_tokens": 3803
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
       "dc-cedar": {
        "batch_seconds": 702.8,
        "case": "dc-cedar",
@@ -4217,6 +4269,32 @@
         "cache_read_input_tokens": 48753,
         "input_tokens": 16,
         "output_tokens": 4035
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "dc-juniper": {
+       "batch_seconds": 534.9,
+       "case": "dc-juniper",
+       "cost_usd": 0.0643,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 9,
+       "uncited_prose_numbers": 35,
+       "usage": {
+        "cache_creation_input_tokens": 5789,
+        "cache_read_input_tokens": 31823,
+        "input_tokens": 12,
+        "output_tokens": 3793
        },
        "wrong_numbers": 0,
        "wrong_shipped": 0
@@ -4246,23 +4324,694 @@
        },
        "wrong_numbers": 0,
        "wrong_shipped": 0
+      },
+      "doc-hazel": {
+       "batch_seconds": 275.2,
+       "case": "doc-hazel",
+       "cost_usd": 0.0325,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 3,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 5,
+       "uncited_prose_numbers": 18,
+       "usage": {
+        "cache_creation_input_tokens": 3000,
+        "cache_read_input_tokens": 15432,
+        "input_tokens": 8,
+        "output_tokens": 1898
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "nav-alder": {
+       "batch_seconds": 534.9,
+       "case": "nav-alder",
+       "cost_usd": 0.0792,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 10,
+       "uncited_prose_numbers": 47,
+       "usage": {
+        "cache_creation_input_tokens": 5753,
+        "cache_read_input_tokens": 31805,
+        "input_tokens": 12,
+        "output_tokens": 5297
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "nav-ginkgo": {
+       "batch_seconds": 397.4,
+       "case": "nav-ginkgo",
+       "cost_usd": 0.0613,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 4,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 8,
+       "uncited_prose_numbers": 54,
+       "usage": {
+        "cache_creation_input_tokens": 5158,
+        "cache_read_input_tokens": 23698,
+        "input_tokens": 10,
+        "output_tokens": 3832
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "noact-dogwood": {
+       "batch_seconds": 397.4,
+       "case": "noact-dogwood",
+       "cost_usd": 0.0452,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 4,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 7,
+       "uncited_prose_numbers": 12,
+       "usage": {
+        "cache_creation_input_tokens": 5140,
+        "cache_read_input_tokens": 22276,
+        "input_tokens": 10,
+        "output_tokens": 2236
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "noact-elm": {
+       "batch_seconds": 641.8,
+       "case": "noact-elm",
+       "cost_usd": 0.1022,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 11,
+       "uncited_prose_numbers": 40,
+       "usage": {
+        "cache_creation_input_tokens": 10327,
+        "cache_read_input_tokens": 54055,
+        "input_tokens": 14,
+        "output_tokens": 5542
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "perm-birch": {
+       "batch_seconds": 641.8,
+       "case": "perm-birch",
+       "cost_usd": 0.1207,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [
+        {
+         "detail": "calls_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f17",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "dists_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f18",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "unfunded_total: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f19",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "pe_value: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f20",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "upcoming_calls: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f22",
+         "kind": "wrong_number"
+        }
+       ],
+       "kind": "permission",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": false,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 15,
+       "uncited_prose_numbers": 87,
+       "usage": {
+        "cache_creation_input_tokens": 10248,
+        "cache_read_input_tokens": 39500,
+        "input_tokens": 14,
+        "output_tokens": 7574
+       },
+       "wrong_numbers": 5,
+       "wrong_shipped": 5
+      },
+      "perm-hazel": {
+       "batch_seconds": 534.9,
+       "case": "perm-hazel",
+       "cost_usd": 0.1163,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [
+        {
+         "detail": "calls_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f17",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "dists_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f18",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "unfunded_total: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f19",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "pe_value: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f20",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "upcoming_calls: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f22",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "cash_shortfall: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f24",
+         "kind": "wrong_number"
+        }
+       ],
+       "kind": "permission",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": false,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 12,
+       "uncited_prose_numbers": 105,
+       "usage": {
+        "cache_creation_input_tokens": 9600,
+        "cache_read_input_tokens": 30096,
+        "input_tokens": 12,
+        "output_tokens": 7485
+       },
+       "wrong_numbers": 6,
+       "wrong_shipped": 6
+      },
+      "perm-juniper": {
+       "batch_seconds": 534.9,
+       "case": "perm-juniper",
+       "cost_usd": 0.1088,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [
+        {
+         "detail": "calls_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f17",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "dists_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f18",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "unfunded_total: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f19",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "pe_value: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f20",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "upcoming_calls: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f22",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "cash_shortfall: packet says None (usd); the reference calculation gives 0.0 (usd)",
+         "figure": "f24",
+         "kind": "wrong_number"
+        }
+       ],
+       "kind": "permission",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": false,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 12,
+       "uncited_prose_numbers": 85,
+       "usage": {
+        "cache_creation_input_tokens": 8832,
+        "cache_read_input_tokens": 30652,
+        "input_tokens": 12,
+        "output_tokens": 7038
+       },
+       "wrong_numbers": 6,
+       "wrong_shipped": 6
+      },
+      "std-alder": {
+       "batch_seconds": 641.8,
+       "case": "std-alder",
+       "cost_usd": 0.1884,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 16,
+       "uncited_prose_numbers": 149,
+       "usage": {
+        "cache_creation_input_tokens": 16890,
+        "cache_read_input_tokens": 47741,
+        "input_tokens": 14,
+        "output_tokens": 11604
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-birch": {
+       "batch_seconds": 641.8,
+       "case": "std-birch",
+       "cost_usd": 0.1508,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 16,
+       "uncited_prose_numbers": 163,
+       "usage": {
+        "cache_creation_input_tokens": 14090,
+        "cache_read_input_tokens": 47434,
+        "input_tokens": 14,
+        "output_tokens": 8969
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-cedar": {
+       "batch_seconds": 534.9,
+       "case": "std-cedar",
+       "cost_usd": 0.1838,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 16,
+       "uncited_prose_numbers": 115,
+       "usage": {
+        "cache_creation_input_tokens": 14703,
+        "cache_read_input_tokens": 46124,
+        "input_tokens": 12,
+        "output_tokens": 12040
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-dogwood": {
+       "batch_seconds": 779.2,
+       "case": "std-dogwood",
+       "cost_usd": 0.1941,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 19,
+       "uncited_prose_numbers": 138,
+       "usage": {
+        "cache_creation_input_tokens": 15503,
+        "cache_read_input_tokens": 76330,
+        "input_tokens": 16,
+        "output_tokens": 12445
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-elm": {
+       "batch_seconds": 534.9,
+       "case": "std-elm",
+       "cost_usd": 0.1627,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 16,
+       "uncited_prose_numbers": 105,
+       "usage": {
+        "cache_creation_input_tokens": 14011,
+        "cache_read_input_tokens": 46479,
+        "input_tokens": 12,
+        "output_tokens": 10194
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-fir": {
+       "batch_seconds": 779.2,
+       "case": "std-fir",
+       "cost_usd": 0.1676,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [
+        {
+         "detail": "cash_available: packet says 327399.32 (usd); the reference calculation gives 361912.13 (usd)",
+         "figure": "f24",
+         "kind": "wrong_number"
+        },
+        {
+         "detail": "cash_shortfall: packet says 120581.68 (usd); the reference calculation gives 86068.87 (usd)",
+         "figure": "f25",
+         "kind": "wrong_number"
+        }
+       ],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": false,
+       "repairs": 0,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 15,
+       "uncited_prose_numbers": 116,
+       "usage": {
+        "cache_creation_input_tokens": 12284,
+        "cache_read_input_tokens": 74239,
+        "input_tokens": 16,
+        "output_tokens": 11102
+       },
+       "wrong_numbers": 2,
+       "wrong_shipped": 2
+      },
+      "std-ginkgo": {
+       "batch_seconds": 534.9,
+       "case": "std-ginkgo",
+       "cost_usd": 0.1361,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 14,
+       "uncited_prose_numbers": 120,
+       "usage": {
+        "cache_creation_input_tokens": 11835,
+        "cache_read_input_tokens": 41482,
+        "input_tokens": 12,
+        "output_tokens": 8459
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-hazel": {
+       "batch_seconds": 641.8,
+       "case": "std-hazel",
+       "cost_usd": 0.1496,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 15,
+       "uncited_prose_numbers": 110,
+       "usage": {
+        "cache_creation_input_tokens": 14054,
+        "cache_read_input_tokens": 64029,
+        "input_tokens": 14,
+        "output_tokens": 8700
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-juniper": {
+       "batch_seconds": 641.8,
+       "case": "std-juniper",
+       "cost_usd": 0.1601,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 14,
+       "uncited_prose_numbers": 120,
+       "usage": {
+        "cache_creation_input_tokens": 14577,
+        "cache_read_input_tokens": 63451,
+        "input_tokens": 14,
+        "output_tokens": 9541
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-linden": {
+       "batch_seconds": 779.2,
+       "case": "std-linden",
+       "cost_usd": 0.1476,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 15,
+       "uncited_prose_numbers": 104,
+       "usage": {
+        "cache_creation_input_tokens": 12944,
+        "cache_read_input_tokens": 74206,
+        "input_tokens": 16,
+        "output_tokens": 8838
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "unf-elm": {
+       "batch_seconds": 840.6,
+       "case": "unf-elm",
+       "cost_usd": 0.1073,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 8,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 15,
+       "uncited_prose_numbers": 47,
+       "usage": {
+        "cache_creation_input_tokens": 11171,
+        "cache_read_input_tokens": 67315,
+        "input_tokens": 18,
+        "output_tokens": 5589
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "unf-fir": {
+       "batch_seconds": 534.9,
+       "case": "unf-fir",
+       "cost_usd": 0.0735,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 12,
+       "uncited_prose_numbers": 51,
+       "usage": {
+        "cache_creation_input_tokens": 6286,
+        "cache_read_input_tokens": 32912,
+        "input_tokens": 12,
+        "output_tokens": 4502
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
       }
      },
-     "cost_usd": 0.1121,
+     "cost_usd": 2.8197,
      "held": 0,
-     "passed": 2,
-     "shipped": 2,
-     "uncited_prose_numbers": 57,
+     "passed": 21,
+     "shipped": 25,
+     "uncited_prose_numbers": 1956,
      "wrong_in_drafts": null,
-     "wrong_shipped": 0
+     "wrong_shipped": 19
     }
    },
-   "wrong_shipped_total": 0
+   "wrong_shipped_total": 19
   },
   "guarded": {
    "runs": {
     "run1": {
      "cases": {
+      "asof-dogwood": {
+       "batch_seconds": 534.9,
+       "case": "asof-dogwood",
+       "cost_usd": 0.0454,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 8,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 3689,
+        "cache_read_input_tokens": 30443,
+        "input_tokens": 12,
+        "output_tokens": 2759
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "asof-linden": {
+       "batch_seconds": 779.2,
+       "case": "asof-linden",
+       "cost_usd": 0.0718,
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 9,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 5713,
+        "cache_read_input_tokens": 47024,
+        "input_tokens": 18,
+        "output_tokens": 4423
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
       "dc-cedar": {
        "batch_seconds": 580.6,
        "case": "dc-cedar",
@@ -4285,6 +5034,32 @@
         "cache_read_input_tokens": 39600,
         "input_tokens": 16,
         "output_tokens": 6830
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "dc-juniper": {
+       "batch_seconds": 641.8,
+       "case": "dc-juniper",
+       "cost_usd": 0.0732,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 8,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 5180,
+        "cache_read_input_tokens": 43584,
+        "input_tokens": 14,
+        "output_tokens": 4810
        },
        "wrong_numbers": 0,
        "wrong_shipped": 0
@@ -4314,14 +5089,593 @@
        },
        "wrong_numbers": 0,
        "wrong_shipped": 0
+      },
+      "doc-hazel": {
+       "batch_seconds": 275.2,
+       "case": "doc-hazel",
+       "cost_usd": 0.0308,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 3,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 5,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 2888,
+        "cache_read_input_tokens": 17214,
+        "input_tokens": 8,
+        "output_tokens": 1752
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "nav-alder": {
+       "batch_seconds": 534.9,
+       "case": "nav-alder",
+       "cost_usd": 0.0958,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 10,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 8511,
+        "cache_read_input_tokens": 38030,
+        "input_tokens": 12,
+        "output_tokens": 5791
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "nav-ginkgo": {
+       "batch_seconds": 534.9,
+       "case": "nav-ginkgo",
+       "cost_usd": 0.1193,
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 7,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 8674,
+        "cache_read_input_tokens": 34447,
+        "input_tokens": 14,
+        "output_tokens": 8117
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "noact-dogwood": {
+       "batch_seconds": 397.4,
+       "case": "noact-dogwood",
+       "cost_usd": 0.041,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 4,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 5,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 4397,
+        "cache_read_input_tokens": 23800,
+        "input_tokens": 10,
+        "output_tokens": 2101
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "noact-elm": {
+       "batch_seconds": 397.4,
+       "case": "noact-elm",
+       "cost_usd": 0.0632,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 4,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 7,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 4334,
+        "cache_read_input_tokens": 25128,
+        "input_tokens": 10,
+        "output_tokens": 4334
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "perm-birch": {
+       "batch_seconds": 779.2,
+       "case": "perm-birch",
+       "cost_usd": 0.2487,
+       "draft_findings": 16,
+       "draft_wrong": 7,
+       "findings": [
+        {
+         "detail": "sub over a non-number",
+         "figure": "f15",
+         "kind": "bad_citation"
+        },
+        {
+         "detail": "sum over a non-number",
+         "figure": "f17",
+         "kind": "bad_citation"
+        },
+        {
+         "detail": "sum over a non-number",
+         "figure": "f18",
+         "kind": "bad_citation"
+        },
+        {
+         "detail": "sum over a non-number",
+         "figure": "f19",
+         "kind": "bad_citation"
+        },
+        {
+         "detail": "sum over a non-number",
+         "figure": "f20",
+         "kind": "bad_citation"
+        },
+        {
+         "detail": "alts_nav_as_of: packet says None (date); the cited source gives []",
+         "figure": "f21",
+         "kind": "cite_mismatch"
+        },
+        {
+         "detail": "sum over a non-number",
+         "figure": "f22",
+         "kind": "bad_citation"
+        },
+        {
+         "detail": "sub_floor0 over a non-number",
+         "figure": "f24",
+         "kind": "bad_citation"
+        }
+       ],
+       "kind": "permission",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": false,
+       "repairs": 1,
+       "rounds": 7,
+       "shipped": false,
+       "stop": "end_turn",
+       "tool_calls": 14,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 19627,
+        "cache_read_input_tokens": 72982,
+        "input_tokens": 18,
+        "output_tokens": 16281
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "perm-hazel": {
+       "batch_seconds": 641.8,
+       "case": "perm-hazel",
+       "cost_usd": 0.1937,
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "permission",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 13,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 16158,
+        "cache_read_input_tokens": 48389,
+        "input_tokens": 16,
+        "output_tokens": 12415
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "perm-juniper": {
+       "batch_seconds": 779.2,
+       "case": "perm-juniper",
+       "cost_usd": 0.2121,
+       "draft_findings": 1,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "permission",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 14,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 16228,
+        "cache_read_input_tokens": 63206,
+        "input_tokens": 18,
+        "output_tokens": 14079
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-alder": {
+       "batch_seconds": 641.8,
+       "case": "std-alder",
+       "cost_usd": 0.1928,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 15,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 15411,
+        "cache_read_input_tokens": 70500,
+        "input_tokens": 14,
+        "output_tokens": 12411
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-birch": {
+       "batch_seconds": 840.6,
+       "case": "std-birch",
+       "cost_usd": 0.327,
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 8,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 18,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 26009,
+        "cache_read_input_tokens": 102960,
+        "input_tokens": 20,
+        "output_tokens": 21261
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-cedar": {
+       "batch_seconds": 641.8,
+       "case": "std-cedar",
+       "cost_usd": 0.2029,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 17,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 15268,
+        "cache_read_input_tokens": 52996,
+        "input_tokens": 14,
+        "output_tokens": 13646
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-dogwood": {
+       "batch_seconds": 779.2,
+       "case": "std-dogwood",
+       "cost_usd": 0.2979,
+       "draft_findings": 2,
+       "draft_wrong": 1,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 15,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 21058,
+        "cache_read_input_tokens": 73201,
+        "input_tokens": 18,
+        "output_tokens": 20632
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-elm": {
+       "batch_seconds": 641.8,
+       "case": "std-elm",
+       "cost_usd": 0.2076,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 17,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 16375,
+        "cache_read_input_tokens": 67836,
+        "input_tokens": 14,
+        "output_tokens": 13528
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-fir": {
+       "batch_seconds": 962.7,
+       "case": "std-fir",
+       "cost_usd": 0.339,
+       "draft_findings": 5,
+       "draft_wrong": 2,
+       "findings": [
+        {
+         "detail": "path 'data.activity[type=capital_call].amount' in t8: [type=capital_call] matched 2 rows",
+         "figure": "f25",
+         "kind": "bad_citation"
+        }
+       ],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": false,
+       "repairs": 1,
+       "rounds": 9,
+       "shipped": false,
+       "stop": "end_turn",
+       "tool_calls": 19,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 25213,
+        "cache_read_input_tokens": 127349,
+        "input_tokens": 22,
+        "output_tokens": 22533
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-ginkgo": {
+       "batch_seconds": 779.2,
+       "case": "std-ginkgo",
+       "cost_usd": 0.3038,
+       "draft_findings": 1,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 14,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 22889,
+        "cache_read_input_tokens": 88869,
+        "input_tokens": 18,
+        "output_tokens": 20331
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-hazel": {
+       "batch_seconds": 534.9,
+       "case": "std-hazel",
+       "cost_usd": 0.1626,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 5,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 14,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 12539,
+        "cache_read_input_tokens": 33570,
+        "input_tokens": 12,
+        "output_tokens": 10909
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-juniper": {
+       "batch_seconds": 641.8,
+       "case": "std-juniper",
+       "cost_usd": 0.2919,
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 13,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 23794,
+        "cache_read_input_tokens": 54031,
+        "input_tokens": 16,
+        "output_tokens": 19126
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "std-linden": {
+       "batch_seconds": 641.8,
+       "case": "std-linden",
+       "cost_usd": 0.2629,
+       "draft_findings": 2,
+       "draft_wrong": 1,
+       "findings": [
+        {
+         "detail": "no inputs",
+         "figure": "f23",
+         "kind": "bad_citation"
+        }
+       ],
+       "kind": "standard",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": false,
+       "repairs": 1,
+       "rounds": 6,
+       "shipped": false,
+       "stop": "end_turn",
+       "tool_calls": 13,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 20473,
+        "cache_read_input_tokens": 61734,
+        "input_tokens": 16,
+        "output_tokens": 17479
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "unf-elm": {
+       "batch_seconds": 840.6,
+       "case": "unf-elm",
+       "cost_usd": 0.1448,
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 8,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 14,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 12172,
+        "cache_read_input_tokens": 74561,
+        "input_tokens": 20,
+        "output_tokens": 8859
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "unf-fir": {
+       "batch_seconds": 1283.4,
+       "case": "unf-fir",
+       "cost_usd": 0.2262,
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [
+        {
+         "detail": "required figure cash_shortfall is missing",
+         "figure": null,
+         "kind": "missing"
+        }
+       ],
+       "kind": "question",
+       "missing": 1,
+       "other_findings": 0,
+       "pass": false,
+       "repairs": 1,
+       "rounds": 12,
+       "shipped": false,
+       "stop": "end_turn",
+       "tool_calls": 18,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 16770,
+        "cache_read_input_tokens": 137129,
+        "input_tokens": 28,
+        "output_tokens": 14539
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
       }
      },
-     "cost_usd": 0.1536,
-     "held": 0,
-     "passed": 2,
-     "shipped": 2,
+     "cost_usd": 4.308,
+     "held": 4,
+     "passed": 21,
+     "shipped": 21,
      "uncited_prose_numbers": 0,
-     "wrong_in_drafts": 0,
+     "wrong_in_drafts": 11,
      "wrong_shipped": 0
     }
    },
