@@ -1,8 +1,10 @@
 {
- "api_spend_all_runs_usd": 14.1043,
+ "api_spend_all_runs_usd": 21.7397,
  "by_run": {
   "baseline/run1": 2.7783,
-  "guarded/run1": 4.1987
+  "guarded/run1": 4.1987,
+  "guarded/run2": 3.5336,
+  "guarded/run3": 4.1017
  },
- "total_usd": 6.977
+ "total_usd": 14.6123
 }
