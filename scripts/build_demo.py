@@ -161,7 +161,7 @@ def main():
     inj_rows = "".join(
         f"<tr><td>{esc(k[:1].upper() + k[1:])}</td><td class='tx'>{esc(inj_what[k])}</td>"
         f"<td class='n'>{v['caught']:,} of {v['planted']:,}</td></tr>"
-        for k, v in inj["by_kind"].items()
+        for k, v in sorted(inj["by_kind"].items(), key=lambda kv: list(inj_what).index(kv[0]))
     )
     spend = json.loads((ROOT / "out/spend.json").read_text())
     by_id = {c["id"]: c for c in CASES}
@@ -201,7 +201,11 @@ def main():
             f'<div class="strip" role="group" aria-label="{esc(name)}: every case">{cells}</div>'
             f'<div class="vscore"><b>{cleared}</b><span>of 25 cleared on {"every one of " + str(len(vruns)) + " runs" if len(vruns) > 1 else "its one run"}<br>'
             f"{wrong} wrong number{'s' if wrong != 1 else ''} shipped</span></div>"
-            f'<span class="gate {"go" if go else "nogo"}">{"GO" if go else "NO-GO"}</span></div>'
+            + (
+                f'<span class="gate {"go" if go else "nogo"}">{"GO" if go else "NO-GO"}</span></div>'
+                if vruns is g
+                else '<span class="gate none" aria-hidden="true"></span></div>'
+            )
         )
     verdict = "".join(rows)
 
@@ -211,7 +215,7 @@ def main():
         a, b = g[k], bl.get(k, {"passed": "not run", "wrong_shipped": "", "uncited_prose_numbers": ""})
         run_rows.append(
             f"<tr><td class='n'>{esc(k.replace('run', 'Run '))}</td><td class='n'>{a['passed']}</td><td class='n'>{a['held']}</td>"
-            f"<td class='n'>{a['wrong_in_drafts']}</td><td class='n'>{a['wrong_shipped']}</td>"
+            f"<td class='n'>{sum(c['repairs'] for c in a['cases'].values())}</td><td class='n'>{a['wrong_shipped']}</td>"
             f"<td class='n'>{b.get('passed', '')}</td><td class='n'>{b.get('wrong_shipped', '')}</td>"
             f"<td class='n'>{b.get('uncited_prose_numbers', '')}</td></tr>"
         )
@@ -293,6 +297,12 @@ def main():
         '<div class="bars" role="img" aria-label="Wrong numbers shipped by trap, both setups">'
         + "".join(rows_)
         + "</div>"
+        + '<div class="key"><span><i style="background:var(--ink)"></i>No citations or checks</span>'
+        + '<span><i style="background:var(--green)"></i>Cited and checked</span></div>'
+        if any(max(v) for v in wrong_by.values())
+        else '<p class="note">Neither version shipped a wrong number on any trap. On an earlier prompt that defined '
+        "available cash loosely, the unchecked version shipped two: it used the cash of the account that pays capital "
+        "calls as household cash, so cash came out $34,513 low and the shortfall $34,513 high.</p>"
     )
     shared_txt = "run 1" if len(shared) == 1 else f"the {len(shared)} runs both versions made"
 

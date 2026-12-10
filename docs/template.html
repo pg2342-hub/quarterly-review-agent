@@ -29,6 +29,7 @@
 .gate{justify-self:end;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 14px;border-radius:999px;font:500 13px/1 var(--mono);letter-spacing:.06em}
 .gate.go{background:var(--green-wash);color:var(--green)}
 .gate.nogo{background:var(--ink);color:var(--paper)}
+.gate.none{background:transparent;padding:0}
 .legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 24px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
 .legend span{display:inline-flex;align-items:center;gap:8px}
 .legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent}
@@ -171,7 +172,7 @@
 <div class="stats">
   <div class="stat"><b>{{G_WRONG}}</b><span>wrong numbers reached the advisor with citations and checks ({{N_RUNS}})</span></div>
   <div class="stat"><b>{{B_WRONG}}</b><span>wrong numbers the same model shipped without them ({{B_RUNS}})</span></div>
-  <div class="stat"><b>{{G_HELD}}</b><span>packets held for the advisor, with the reasons listed</span></div>
+  <div class="stat"><b>{{INJ_CAUGHT}}</b><span>of {{INJ_PLANTED}} planted errors caught by the checker</span></div>
   <div class="stat"><b>{{COST_CASE}}</b><span>per case on average (Message Batches, cached prompt)</span></div>
 </div>
 
@@ -188,13 +189,12 @@
   </div>
 
   <h2 id="runs">Run by run</h2>
-  <div class="scroll"><table class="t"><thead><tr><th></th><th colspan="4" class="grp">Cited and checked</th><th colspan="3" class="grp">No checks</th></tr><tr><th>Run</th><th>Cleared</th><th>Held</th><th>Caught in drafts</th><th>Wrong shipped</th><th>Cleared</th><th>Wrong shipped</th><th>Untraced numbers</th></tr></thead><tbody>{{RUN_ROWS}}</tbody></table></div>
-  <p class="note">A case clears when its packet reaches the approval queue with every required figure present and right. Caught in drafts counts wrong numbers the checker found before its one repair round. Untraced numbers are digits the unchecked version wrote into its prose, which nobody can trace back to a tool call.</p>
+  <div class="scroll"><table class="t"><thead><tr><th></th><th colspan="4" class="grp">Cited and checked</th><th colspan="3" class="grp">No checks</th></tr><tr><th>Run</th><th>Cleared</th><th>Held</th><th>Sent back once</th><th>Wrong shipped</th><th>Cleared</th><th>Wrong shipped</th><th>Untraced numbers</th></tr></thead><tbody>{{RUN_ROWS}}</tbody></table></div>
+  <p class="note">A case clears when its packet reaches the approval queue with every required figure present and right. Sent back once counts drafts the checker returned to the agent with its findings: uncited digits, citations that did not resolve, values that did not match their field. A draft that still fails after that round is held. Untraced numbers are digits the unchecked version wrote into its prose, which nobody can trace back to a tool call.</p>
 
   <h2 id="traps">Where wrong numbers come from</h2>
   <p class="point">Wrong numbers that would have reached the advisor's queue, by the trap each case is built around, summed over {{SHARED}}.</p>
   {{SVG}}
-  <div class="key"><span><i style="background:var(--ink)"></i>No citations or checks</span><span><i style="background:var(--green)"></i>Cited and checked</span></div>
 
   <h2 id="planted">Planted errors</h2>
   <p class="point">With few model mistakes to catch, I planted them. Every packet the checker cleared gets one error at a time, and the checker sees the changed packet. It caught {{INJ_CAUGHT}} of {{INJ_PLANTED}}.</p>
