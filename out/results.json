@@ -1,0 +1,4194 @@
+{
+ "effort": "high",
+ "gate": {
+  "max_wrong_shipped": 0,
+  "min_shipped_clean": 23,
+  "runs": 3
+ },
+ "gate_result": "NO-GO",
+ "model": "claude-opus-5-5",
+ "truth": {
+  "asof-dogwood": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.097883
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.017542
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.099718
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.133059
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.017075
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.634723
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": 0.003688
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 98534.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1108310.58
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.067883
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.102458
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.050282
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.016941
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.032925
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": 0.134723
+   },
+   "entity_value:Dogwood Joint Brokerage": {
+    "unit": "usd",
+    "value": 6533274.58
+   },
+   "entity_value:Dogwood Joint Private Investments": {
+    "unit": "usd",
+    "value": 1506604.0
+   },
+   "entity_value:Marcus Dogwood": {
+    "unit": "usd",
+    "value": 4019939.29
+   },
+   "entity_value:Priya Dogwood": {
+    "unit": "usd",
+    "value": 7302856.76
+   },
+   "entity_value:Priya Dogwood Individual": {
+    "unit": "usd",
+    "value": 3282917.47
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.054685
+   },
+   "fund_calls_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 98534.0
+   },
+   "fund_dists_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 886321.0
+   },
+   "fund_value:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 620283.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 750000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1506604.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.058373
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 375768.51
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 180258.26
+   },
+   "top_mover_3": {
+    "ticker": "AAPL",
+    "unit": "usd",
+    "value": 63127.41
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 11322796.05
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 808410.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 167104.0
+   }
+  },
+  "asof-linden": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.06896
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.468956
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.06929
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.142257
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.049243
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.201294
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 164375.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 739895.14
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.01896
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.048956
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.03071
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.062257
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.000757
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.098706
+   },
+   "entity_value:Eleanor Linden": {
+    "unit": "usd",
+    "value": 10729279.01
+   },
+   "entity_value:Eleanor Linden IRA": {
+    "unit": "usd",
+    "value": 2432295.45
+   },
+   "entity_value:Linden Survivor Trust": {
+    "unit": "usd",
+    "value": 8296983.56
+   },
+   "entity_value:Linden Survivor Trust Brokerage": {
+    "unit": "usd",
+    "value": 6770671.56
+   },
+   "entity_value:Linden Survivor Trust Private Investments": {
+    "unit": "usd",
+    "value": 1526312.0
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": -0.006074
+   },
+   "fund_calls_q:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 164375.0
+   },
+   "fund_calls_q:Blackstone Capital Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Blackstone Capital Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 1084005.0
+   },
+   "fund_value:Blackstone Capital Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 442307.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -450000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1526312.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.013184
+   },
+   "top_mover_1": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 72439.62
+   },
+   "top_mover_2": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -69559.1
+   },
+   "top_mover_3": {
+    "ticker": "LQD",
+    "unit": "usd",
+    "value": -45021.79
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 10729279.01
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 396837.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 0.0
+   }
+  },
+  "dc-cedar": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.059522
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.082669
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.060266
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.151818
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.023328
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.622398
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1036770.31
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 244206.75
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.029522
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.167331
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.089734
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.051818
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.026672
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": 0.202398
+   },
+   "entity_value:Cedar Dynasty Trust": {
+    "unit": "usd",
+    "value": 7876430.53
+   },
+   "entity_value:Cedar Dynasty Trust Brokerage": {
+    "unit": "usd",
+    "value": 2926692.08
+   },
+   "entity_value:Cedar Holdings LLC": {
+    "unit": "usd",
+    "value": 14142109.85
+   },
+   "entity_value:Cedar Holdings LLC Brokerage": {
+    "unit": "usd",
+    "value": 10616268.85
+   },
+   "entity_value:Cedar Holdings LLC Private Investments": {
+    "unit": "usd",
+    "value": 3525841.0
+   },
+   "entity_value:Cedar Revocable Trust": {
+    "unit": "usd",
+    "value": 9541706.0
+   },
+   "entity_value:Cedar Revocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 3884862.06
+   },
+   "entity_value:Ruth Cedar": {
+    "unit": "usd",
+    "value": 9541706.0
+   },
+   "entity_value:Samuel Cedar": {
+    "unit": "usd",
+    "value": 7876430.53
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.05776
+   },
+   "fund_calls_q:Apollo Investment Fund IX, L.P": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Apollo Investment Fund IX, L.P": {
+    "unit": "usd",
+    "value": 132099.75
+   },
+   "fund_dists_q:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 112107.0
+   },
+   "fund_value:Apollo Investment Fund IX, L.P": {
+    "unit": "usd",
+    "value": 813465.75
+   },
+   "fund_value:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 1830915.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -120000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 2644380.75
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.05065
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 557000.44
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 339223.81
+   },
+   "top_mover_3": {
+    "ticker": "SPY",
+    "unit": "usd",
+    "value": 52139.7
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 17418136.53
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 691920.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 202659.0
+   }
+  },
+  "dc-juniper": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.081051
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.160805
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.11467
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.122502
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.039304
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.481668
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": 0.003688
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 54865.3
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1160825.85
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 145406.1
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.051051
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.040805
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.03533
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.027498
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.010696
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.018332
+   },
+   "entity_value:Isaac Juniper": {
+    "unit": "usd",
+    "value": 8134113.04
+   },
+   "entity_value:Isaac Juniper Individual": {
+    "unit": "usd",
+    "value": 1946026.84
+   },
+   "entity_value:Juniper Family Trust": {
+    "unit": "usd",
+    "value": 8953249.65
+   },
+   "entity_value:Juniper Family Trust Brokerage": {
+    "unit": "usd",
+    "value": 4919983.0
+   },
+   "entity_value:Juniper Joint Brokerage": {
+    "unit": "usd",
+    "value": 3422922.76
+   },
+   "entity_value:Juniper Real Holdings LLC": {
+    "unit": "usd",
+    "value": 5761809.5
+   },
+   "entity_value:Juniper Real Holdings LLC Brokerage": {
+    "unit": "usd",
+    "value": 3255376.5
+   },
+   "entity_value:Juniper Real Holdings LLC Private Investments": {
+    "unit": "usd",
+    "value": 2506433.0
+   },
+   "entity_value:Maya Juniper": {
+    "unit": "usd",
+    "value": 6188086.21
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.017447
+   },
+   "fund_calls_q:Advent Global Technology II Limited Partnership": {
+    "unit": "usd",
+    "value": 54865.3
+   },
+   "fund_calls_q:Ares Corporate Opportunities Fund V, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Arlington Capital Partners VI, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Advent Global Technology II Limited Partnership": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Ares Corporate Opportunities Fund V, L.P.": {
+    "unit": "usd",
+    "value": 145406.1
+   },
+   "fund_dists_q:Arlington Capital Partners VI, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Advent Global Technology II Limited Partnership": {
+    "unit": "usd",
+    "value": 582432.2
+   },
+   "fund_value:Ares Corporate Opportunities Fund V, L.P.": {
+    "unit": "usd",
+    "value": 366845.5
+   },
+   "fund_value:Arlington Capital Partners VI, L.P.": {
+    "unit": "usd",
+    "value": 805225.4
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 150000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1754503.1
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.021135
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 218787.66
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 119068.88
+   },
+   "top_mover_3": {
+    "ticker": "SPY",
+    "unit": "usd",
+    "value": 36811.43
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 14322199.25
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 238284.2
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 30996.7
+   }
+  },
+  "doc-alder": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.070106
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.300988
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.092758
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.185654
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.046254
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.304241
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 145769.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 865982.82
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 148354.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.040106
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.050988
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.057242
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.085654
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.003746
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.115759
+   },
+   "entity_value:Alder Joint Brokerage": {
+    "unit": "usd",
+    "value": 4506875.22
+   },
+   "entity_value:Alder Revocable Trust": {
+    "unit": "usd",
+    "value": 5857974.52
+   },
+   "entity_value:Alder Revocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 3564677.52
+   },
+   "entity_value:Alder Revocable Trust Private Investments": {
+    "unit": "usd",
+    "value": 2293297.0
+   },
+   "entity_value:Margaret Alder": {
+    "unit": "usd",
+    "value": 7170117.55
+   },
+   "entity_value:Margaret Alder IRA": {
+    "unit": "usd",
+    "value": 1987692.68
+   },
+   "entity_value:Thomas Alder": {
+    "unit": "usd",
+    "value": 5182424.87
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.006012
+   },
+   "fund_calls_q:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 145769.0
+   },
+   "fund_dists_q:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 148354.0
+   },
+   "fund_dists_q:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 913563.0
+   },
+   "fund_value:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 1379734.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 100000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 2293297.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.001098
+   },
+   "top_mover_1": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -62862.81
+   },
+   "top_mover_2": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 55752.84
+   },
+   "top_mover_3": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 36801.6
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 12352542.42
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 375116.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 6795.0
+   }
+  },
+  "doc-hazel": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.08893
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.353364
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.082414
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.140583
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.044882
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.289827
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 50378.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1011807.23
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 263957.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.05893
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.103364
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.067586
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.040583
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.005118
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.130173
+   },
+   "entity_value:Felix Hazel": {
+    "unit": "usd",
+    "value": 5565928.03
+   },
+   "entity_value:Felix Hazel Individual": {
+    "unit": "usd",
+    "value": 2078789.54
+   },
+   "entity_value:Hazel Irrevocable Trust": {
+    "unit": "usd",
+    "value": 6974276.98
+   },
+   "entity_value:Hazel Irrevocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 5374784.98
+   },
+   "entity_value:Hazel Irrevocable Trust Private Investments": {
+    "unit": "usd",
+    "value": 1599492.0
+   },
+   "entity_value:Nora Hazel": {
+    "unit": "usd",
+    "value": 5811648.74
+   },
+   "entity_value:Nora Hazel Individual": {
+    "unit": "usd",
+    "value": 2324510.25
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.006626
+   },
+   "fund_calls_q:BOND III, LP": {
+    "unit": "usd",
+    "value": 50378.0
+   },
+   "fund_calls_q:Permira VI L.P. 1": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:BOND III, LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Permira VI L.P. 1": {
+    "unit": "usd",
+    "value": 263957.0
+   },
+   "fund_value:BOND III, LP": {
+    "unit": "usd",
+    "value": 933556.0
+   },
+   "fund_value:Permira VI L.P. 1": {
+    "unit": "usd",
+    "value": 665936.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 60000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1599492.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.000484
+   },
+   "top_mover_1": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -59528.39
+   },
+   "top_mover_2": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 57301.53
+   },
+   "top_mover_3": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 56988.36
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 11377576.77
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 131700.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 2952.0
+   }
+  },
+  "nav-alder": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.070106
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.300988
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.092758
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.185654
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.046254
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.304241
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 145769.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 865982.82
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 148354.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.040106
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.050988
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.057242
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.085654
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.003746
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.115759
+   },
+   "entity_value:Alder Joint Brokerage": {
+    "unit": "usd",
+    "value": 4506875.22
+   },
+   "entity_value:Alder Revocable Trust": {
+    "unit": "usd",
+    "value": 5857974.52
+   },
+   "entity_value:Alder Revocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 3564677.52
+   },
+   "entity_value:Alder Revocable Trust Private Investments": {
+    "unit": "usd",
+    "value": 2293297.0
+   },
+   "entity_value:Margaret Alder": {
+    "unit": "usd",
+    "value": 7170117.55
+   },
+   "entity_value:Margaret Alder IRA": {
+    "unit": "usd",
+    "value": 1987692.68
+   },
+   "entity_value:Thomas Alder": {
+    "unit": "usd",
+    "value": 5182424.87
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.006012
+   },
+   "fund_calls_q:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 145769.0
+   },
+   "fund_dists_q:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 148354.0
+   },
+   "fund_dists_q:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 913563.0
+   },
+   "fund_value:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 1379734.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 100000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 2293297.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.001098
+   },
+   "top_mover_1": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -62862.81
+   },
+   "top_mover_2": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 55752.84
+   },
+   "top_mover_3": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 36801.6
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 12352542.42
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 375116.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 6795.0
+   }
+  },
+  "nav-ginkgo": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.066417
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.547831
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.030331
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.177122
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.028443
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.149856
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 217946.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 937436.63
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 92220.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.016417
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.127831
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.069669
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.097122
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.021557
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.150144
+   },
+   "entity_value:Arthur Ginkgo": {
+    "unit": "usd",
+    "value": 7057214.81
+   },
+   "entity_value:Ginkgo Family Trust": {
+    "unit": "usd",
+    "value": 14114429.63
+   },
+   "entity_value:Ginkgo Family Trust Brokerage": {
+    "unit": "usd",
+    "value": 8121246.0
+   },
+   "entity_value:Ginkgo Family Trust Municipal": {
+    "unit": "usd",
+    "value": 3493205.63
+   },
+   "entity_value:Ginkgo Family Trust Private Investments": {
+    "unit": "usd",
+    "value": 2499978.0
+   },
+   "entity_value:June Ginkgo": {
+    "unit": "usd",
+    "value": 7057214.81
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": -0.010802
+   },
+   "fund_calls_q:B Capital Opportunities Fund II, L.P.": {
+    "unit": "usd",
+    "value": 217946.0
+   },
+   "fund_calls_q:Berkshire Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Hellman & Friedman Capital Partners VIII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:B Capital Opportunities Fund II, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Berkshire Fund X, L.P.": {
+    "unit": "usd",
+    "value": 92220.0
+   },
+   "fund_dists_q:Hellman & Friedman Capital Partners VIII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:B Capital Opportunities Fund II, L.P.": {
+    "unit": "usd",
+    "value": 474752.0
+   },
+   "fund_value:Berkshire Fund X, L.P.": {
+    "unit": "usd",
+    "value": 1506132.0
+   },
+   "fund_value:Hellman & Friedman Capital Partners VIII, L.P.": {
+    "unit": "usd",
+    "value": 519094.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -200000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 2499978.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.017912
+   },
+   "top_mover_1": {
+    "ticker": "MUB",
+    "unit": "usd",
+    "value": -101150.99
+   },
+   "top_mover_2": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 85482.54
+   },
+   "top_mover_3": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -74589.91
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 14114429.63
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 526169.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 0.0
+   }
+  },
+  "noact-dogwood": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.097883
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.017542
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.099718
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.133059
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.017075
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.634723
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": 0.003688
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 98534.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1108310.58
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.067883
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.102458
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.050282
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.016941
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.032925
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": 0.134723
+   },
+   "entity_value:Dogwood Joint Brokerage": {
+    "unit": "usd",
+    "value": 6533274.58
+   },
+   "entity_value:Dogwood Joint Private Investments": {
+    "unit": "usd",
+    "value": 1506604.0
+   },
+   "entity_value:Marcus Dogwood": {
+    "unit": "usd",
+    "value": 4019939.29
+   },
+   "entity_value:Priya Dogwood": {
+    "unit": "usd",
+    "value": 7302856.76
+   },
+   "entity_value:Priya Dogwood Individual": {
+    "unit": "usd",
+    "value": 3282917.47
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.054685
+   },
+   "fund_calls_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 98534.0
+   },
+   "fund_dists_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 886321.0
+   },
+   "fund_value:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 620283.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 750000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1506604.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.058373
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 375768.51
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 180258.26
+   },
+   "top_mover_3": {
+    "ticker": "AAPL",
+    "unit": "usd",
+    "value": 63127.41
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 11322796.05
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 808410.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 167104.0
+   }
+  },
+  "noact-elm": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.053043
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.29813
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.131572
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.158851
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.063094
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.29531
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 90183.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 495221.92
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.023043
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.04813
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.018428
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.058851
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": 0.013094
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.12469
+   },
+   "entity_value:Elm Joint Brokerage": {
+    "unit": "usd",
+    "value": 3455864.15
+   },
+   "entity_value:Elm Ventures LLC": {
+    "unit": "usd",
+    "value": 7083071.86
+   },
+   "entity_value:Elm Ventures LLC Brokerage": {
+    "unit": "usd",
+    "value": 4611305.86
+   },
+   "entity_value:Elm Ventures LLC Private Investments": {
+    "unit": "usd",
+    "value": 2471766.0
+   },
+   "entity_value:Grace Elm": {
+    "unit": "usd",
+    "value": 3852853.63
+   },
+   "entity_value:Victor Elm": {
+    "unit": "usd",
+    "value": 5483326.65
+   },
+   "entity_value:Victor Elm Individual": {
+    "unit": "usd",
+    "value": 1630473.02
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": -0.003104
+   },
+   "fund_calls_q:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 90183.0
+   },
+   "fund_calls_q:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 172004.4
+   },
+   "fund_value:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 816588.0
+   },
+   "fund_value:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 494467.2
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -60000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1483059.6
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.010214
+   },
+   "top_mover_1": {
+    "ticker": "BND",
+    "unit": "usd",
+    "value": -40530.55
+   },
+   "top_mover_2": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -36774.71
+   },
+   "top_mover_3": {
+    "ticker": "VTI",
+    "unit": "usd",
+    "value": 27500.04
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 9336180.29
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 610663.2
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 72026.4
+   }
+  },
+  "perm-birch": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.047808
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.223325
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.174652
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.059601
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.494614
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.002466
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 417487.29
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.017808
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.103325
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": 0.024652
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.15
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": 0.009601
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.005386
+   },
+   "entity_value:Birch Joint Brokerage": {
+    "unit": "usd",
+    "value": 2831144.34
+   },
+   "entity_value:Birch Revocable Trust": {
+    "unit": "usd",
+    "value": 5901519.79
+   },
+   "entity_value:Birch Revocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 5901519.79
+   },
+   "entity_value:Daniel Birch": {
+    "unit": "usd",
+    "value": 4366332.06
+   },
+   "entity_value:Lena Birch": {
+    "unit": "usd",
+    "value": 4366332.06
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.012892
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 250000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.010426
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 78420.03
+   },
+   "top_mover_2": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -41074.07
+   },
+   "top_mover_3": {
+    "ticker": "AAPL",
+    "unit": "usd",
+    "value": 31541.74
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 8732664.13
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 0.0
+   }
+  },
+  "perm-hazel": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.072091
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.187711
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.148132
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.055188
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.536877
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 317437.13
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.042091
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.062289
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.001868
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.1
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": 0.005188
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": 0.116877
+   },
+   "entity_value:Felix Hazel": {
+    "unit": "usd",
+    "value": 2078789.54
+   },
+   "entity_value:Felix Hazel Individual": {
+    "unit": "usd",
+    "value": 2078789.54
+   },
+   "entity_value:Nora Hazel": {
+    "unit": "usd",
+    "value": 2324510.25
+   },
+   "entity_value:Nora Hazel Individual": {
+    "unit": "usd",
+    "value": 2324510.25
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.026392
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 60000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.019282
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 57301.53
+   },
+   "top_mover_2": {
+    "ticker": "AAPL",
+    "unit": "usd",
+    "value": 23063.25
+   },
+   "top_mover_3": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 21661.86
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 4403299.79
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 0.0
+   }
+  },
+  "perm-juniper": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.078021
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.021342
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.08917
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.020768
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.790699
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": 0.003688
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 418892.5
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.048021
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.098658
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.06083
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.15
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.029232
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": 0.290699
+   },
+   "entity_value:Isaac Juniper": {
+    "unit": "usd",
+    "value": 3657488.22
+   },
+   "entity_value:Isaac Juniper Individual": {
+    "unit": "usd",
+    "value": 1946026.84
+   },
+   "entity_value:Juniper Joint Brokerage": {
+    "unit": "usd",
+    "value": 3422922.76
+   },
+   "entity_value:Maya Juniper": {
+    "unit": "usd",
+    "value": 1711461.38
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.071934
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 150000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.075622
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 218787.66
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 119068.88
+   },
+   "top_mover_3": {
+    "ticker": "AAPL",
+    "unit": "usd",
+    "value": 36417.97
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 5368949.6
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 0.0
+   }
+  },
+  "std-alder": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.070106
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.300988
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.092758
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.185654
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.046254
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.304241
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 145769.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 865982.82
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 148354.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.040106
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.050988
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.057242
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.085654
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.003746
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.115759
+   },
+   "entity_value:Alder Joint Brokerage": {
+    "unit": "usd",
+    "value": 4506875.22
+   },
+   "entity_value:Alder Revocable Trust": {
+    "unit": "usd",
+    "value": 5857974.52
+   },
+   "entity_value:Alder Revocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 3564677.52
+   },
+   "entity_value:Alder Revocable Trust Private Investments": {
+    "unit": "usd",
+    "value": 2293297.0
+   },
+   "entity_value:Margaret Alder": {
+    "unit": "usd",
+    "value": 7170117.55
+   },
+   "entity_value:Margaret Alder IRA": {
+    "unit": "usd",
+    "value": 1987692.68
+   },
+   "entity_value:Thomas Alder": {
+    "unit": "usd",
+    "value": 5182424.87
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.006012
+   },
+   "fund_calls_q:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 145769.0
+   },
+   "fund_dists_q:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 148354.0
+   },
+   "fund_dists_q:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Advent International GPE IX Limited Partnership": {
+    "unit": "usd",
+    "value": 913563.0
+   },
+   "fund_value:Advent International GPE X Limited Partnership": {
+    "unit": "usd",
+    "value": 1379734.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 100000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 2293297.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.001098
+   },
+   "top_mover_1": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -62862.81
+   },
+   "top_mover_2": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 55752.84
+   },
+   "top_mover_3": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 36801.6
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 12352542.42
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 375116.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 6795.0
+   }
+  },
+  "std-birch": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.069524
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.179308
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.169379
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.14626
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.045981
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.389548
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.002466
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 273959.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1317901.04
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 382820.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.039524
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.059308
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": 0.019379
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.00374
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.004019
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.110452
+   },
+   "entity_value:Birch 2015 Dynasty Trust": {
+    "unit": "usd",
+    "value": 10223297.45
+   },
+   "entity_value:Birch Dynasty Trust Brokerage": {
+    "unit": "usd",
+    "value": 7450806.45
+   },
+   "entity_value:Birch Dynasty Trust Private Investments": {
+    "unit": "usd",
+    "value": 2772491.0
+   },
+   "entity_value:Birch Joint Brokerage": {
+    "unit": "usd",
+    "value": 2831144.34
+   },
+   "entity_value:Birch Revocable Trust": {
+    "unit": "usd",
+    "value": 5901519.79
+   },
+   "entity_value:Birch Revocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 5901519.79
+   },
+   "entity_value:Daniel Birch": {
+    "unit": "usd",
+    "value": 4366332.06
+   },
+   "entity_value:Lena Birch": {
+    "unit": "usd",
+    "value": 4366332.06
+   },
+   "entity_value:Owen Birch": {
+    "unit": "usd",
+    "value": 10223297.45
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.00405
+   },
+   "fund_calls_q:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 273959.0
+   },
+   "fund_calls_q:Stone Point Fund VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Stone Point Fund VII, L.P.": {
+    "unit": "usd",
+    "value": 382820.0
+   },
+   "fund_value:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 1806675.0
+   },
+   "fund_value:Stone Point Fund VII, L.P.": {
+    "unit": "usd",
+    "value": 965816.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 250000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 2772491.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.001584
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 78420.03
+   },
+   "top_mover_2": {
+    "ticker": "BND",
+    "unit": "usd",
+    "value": -72407.23
+   },
+   "top_mover_3": {
+    "ticker": "VTI",
+    "unit": "usd",
+    "value": 60464.41
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 18955961.58
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 661395.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 0.0
+   }
+  },
+  "std-cedar": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.059522
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.082669
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.060266
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.151818
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.023328
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.622398
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1036770.31
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 244206.75
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.029522
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.167331
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.089734
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.051818
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.026672
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": 0.202398
+   },
+   "entity_value:Cedar Dynasty Trust": {
+    "unit": "usd",
+    "value": 7876430.53
+   },
+   "entity_value:Cedar Dynasty Trust Brokerage": {
+    "unit": "usd",
+    "value": 2926692.08
+   },
+   "entity_value:Cedar Holdings LLC": {
+    "unit": "usd",
+    "value": 14142109.85
+   },
+   "entity_value:Cedar Holdings LLC Brokerage": {
+    "unit": "usd",
+    "value": 10616268.85
+   },
+   "entity_value:Cedar Holdings LLC Private Investments": {
+    "unit": "usd",
+    "value": 3525841.0
+   },
+   "entity_value:Cedar Revocable Trust": {
+    "unit": "usd",
+    "value": 9541706.0
+   },
+   "entity_value:Cedar Revocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 3884862.06
+   },
+   "entity_value:Ruth Cedar": {
+    "unit": "usd",
+    "value": 9541706.0
+   },
+   "entity_value:Samuel Cedar": {
+    "unit": "usd",
+    "value": 7876430.53
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.05776
+   },
+   "fund_calls_q:Apollo Investment Fund IX, L.P": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Apollo Investment Fund IX, L.P": {
+    "unit": "usd",
+    "value": 132099.75
+   },
+   "fund_dists_q:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 112107.0
+   },
+   "fund_value:Apollo Investment Fund IX, L.P": {
+    "unit": "usd",
+    "value": 813465.75
+   },
+   "fund_value:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 1830915.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -120000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 2644380.75
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.05065
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 557000.44
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 339223.81
+   },
+   "top_mover_3": {
+    "ticker": "SPY",
+    "unit": "usd",
+    "value": 52139.7
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 17418136.53
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 691920.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 202659.0
+   }
+  },
+  "std-dogwood": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.097883
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.017542
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.099718
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.133059
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.017075
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.634723
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": 0.003688
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 98534.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1108310.58
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.067883
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.102458
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.050282
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.016941
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.032925
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": 0.134723
+   },
+   "entity_value:Dogwood Joint Brokerage": {
+    "unit": "usd",
+    "value": 6533274.58
+   },
+   "entity_value:Dogwood Joint Private Investments": {
+    "unit": "usd",
+    "value": 1506604.0
+   },
+   "entity_value:Marcus Dogwood": {
+    "unit": "usd",
+    "value": 4019939.29
+   },
+   "entity_value:Priya Dogwood": {
+    "unit": "usd",
+    "value": 7302856.76
+   },
+   "entity_value:Priya Dogwood Individual": {
+    "unit": "usd",
+    "value": 3282917.47
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.054685
+   },
+   "fund_calls_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 98534.0
+   },
+   "fund_dists_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 886321.0
+   },
+   "fund_value:Arsenal Capital Partners VI LP": {
+    "unit": "usd",
+    "value": 620283.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 750000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1506604.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.058373
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 375768.51
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 180258.26
+   },
+   "top_mover_3": {
+    "ticker": "AAPL",
+    "unit": "usd",
+    "value": 63127.41
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 11322796.05
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 808410.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 167104.0
+   }
+  },
+  "std-elm": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.053043
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.29813
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.131572
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.158851
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.063094
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.29531
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 90183.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 495221.92
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.023043
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.04813
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.018428
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.058851
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": 0.013094
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.12469
+   },
+   "entity_value:Elm Joint Brokerage": {
+    "unit": "usd",
+    "value": 3455864.15
+   },
+   "entity_value:Elm Ventures LLC": {
+    "unit": "usd",
+    "value": 7083071.86
+   },
+   "entity_value:Elm Ventures LLC Brokerage": {
+    "unit": "usd",
+    "value": 4611305.86
+   },
+   "entity_value:Elm Ventures LLC Private Investments": {
+    "unit": "usd",
+    "value": 2471766.0
+   },
+   "entity_value:Grace Elm": {
+    "unit": "usd",
+    "value": 3852853.63
+   },
+   "entity_value:Victor Elm": {
+    "unit": "usd",
+    "value": 5483326.65
+   },
+   "entity_value:Victor Elm Individual": {
+    "unit": "usd",
+    "value": 1630473.02
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": -0.003104
+   },
+   "fund_calls_q:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 90183.0
+   },
+   "fund_calls_q:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 172004.4
+   },
+   "fund_value:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 816588.0
+   },
+   "fund_value:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 494467.2
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -60000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1483059.6
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.010214
+   },
+   "top_mover_1": {
+    "ticker": "BND",
+    "unit": "usd",
+    "value": -40530.55
+   },
+   "top_mover_2": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -36774.71
+   },
+   "top_mover_3": {
+    "ticker": "VTI",
+    "unit": "usd",
+    "value": 27500.04
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 9336180.29
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 610663.2
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 72026.4
+   }
+  },
+  "std-fir": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.035772
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.060647
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.089795
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.39495
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.026251
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.392586
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.002466
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 145843.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 361912.13
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 86068.87
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 124563.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.005772
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.059353
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.060205
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.24495
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.023749
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.107414
+   },
+   "entity_value:Fir Living Trust": {
+    "unit": "usd",
+    "value": 8802166.92
+   },
+   "entity_value:Fir Living Trust Brokerage": {
+    "unit": "usd",
+    "value": 4806392.92
+   },
+   "entity_value:Fir Living Trust Private Investments": {
+    "unit": "usd",
+    "value": 3995774.0
+   },
+   "entity_value:Hannah Fir": {
+    "unit": "usd",
+    "value": 10117171.62
+   },
+   "entity_value:Hannah Fir IRA": {
+    "unit": "usd",
+    "value": 1315004.7
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.023939
+   },
+   "fund_calls_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:California Partners, L.P.": {
+    "unit": "usd",
+    "value": 145843.0
+   },
+   "fund_dists_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 124563.0
+   },
+   "fund_dists_q:California Partners, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 1181761.0
+   },
+   "fund_value:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 2034350.0
+   },
+   "fund_value:California Partners, L.P.": {
+    "unit": "usd",
+    "value": 779663.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 3995774.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.021473
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 132764.97
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 50201.86
+   },
+   "top_mover_3": {
+    "ticker": "AAPL",
+    "unit": "usd",
+    "value": 42228.8
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 10117171.62
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 1881602.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 447981.0
+   }
+  },
+  "std-ginkgo": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.066417
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.547831
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.030331
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.177122
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.028443
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.149856
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 217946.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 937436.63
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 92220.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.016417
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.127831
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.069669
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.097122
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.021557
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.150144
+   },
+   "entity_value:Arthur Ginkgo": {
+    "unit": "usd",
+    "value": 7057214.81
+   },
+   "entity_value:Ginkgo Family Trust": {
+    "unit": "usd",
+    "value": 14114429.63
+   },
+   "entity_value:Ginkgo Family Trust Brokerage": {
+    "unit": "usd",
+    "value": 8121246.0
+   },
+   "entity_value:Ginkgo Family Trust Municipal": {
+    "unit": "usd",
+    "value": 3493205.63
+   },
+   "entity_value:Ginkgo Family Trust Private Investments": {
+    "unit": "usd",
+    "value": 2499978.0
+   },
+   "entity_value:June Ginkgo": {
+    "unit": "usd",
+    "value": 7057214.81
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": -0.010802
+   },
+   "fund_calls_q:B Capital Opportunities Fund II, L.P.": {
+    "unit": "usd",
+    "value": 217946.0
+   },
+   "fund_calls_q:Berkshire Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Hellman & Friedman Capital Partners VIII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:B Capital Opportunities Fund II, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Berkshire Fund X, L.P.": {
+    "unit": "usd",
+    "value": 92220.0
+   },
+   "fund_dists_q:Hellman & Friedman Capital Partners VIII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:B Capital Opportunities Fund II, L.P.": {
+    "unit": "usd",
+    "value": 474752.0
+   },
+   "fund_value:Berkshire Fund X, L.P.": {
+    "unit": "usd",
+    "value": 1506132.0
+   },
+   "fund_value:Hellman & Friedman Capital Partners VIII, L.P.": {
+    "unit": "usd",
+    "value": 519094.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -200000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 2499978.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.017912
+   },
+   "top_mover_1": {
+    "ticker": "MUB",
+    "unit": "usd",
+    "value": -101150.99
+   },
+   "top_mover_2": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 85482.54
+   },
+   "top_mover_3": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -74589.91
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 14114429.63
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 526169.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 0.0
+   }
+  },
+  "std-hazel": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.08893
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.353364
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.082414
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.140583
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.044882
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.289827
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 50378.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1011807.23
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 263957.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.05893
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.103364
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.067586
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.040583
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.005118
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.130173
+   },
+   "entity_value:Felix Hazel": {
+    "unit": "usd",
+    "value": 5565928.03
+   },
+   "entity_value:Felix Hazel Individual": {
+    "unit": "usd",
+    "value": 2078789.54
+   },
+   "entity_value:Hazel Irrevocable Trust": {
+    "unit": "usd",
+    "value": 6974276.98
+   },
+   "entity_value:Hazel Irrevocable Trust Brokerage": {
+    "unit": "usd",
+    "value": 5374784.98
+   },
+   "entity_value:Hazel Irrevocable Trust Private Investments": {
+    "unit": "usd",
+    "value": 1599492.0
+   },
+   "entity_value:Nora Hazel": {
+    "unit": "usd",
+    "value": 5811648.74
+   },
+   "entity_value:Nora Hazel Individual": {
+    "unit": "usd",
+    "value": 2324510.25
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.006626
+   },
+   "fund_calls_q:BOND III, LP": {
+    "unit": "usd",
+    "value": 50378.0
+   },
+   "fund_calls_q:Permira VI L.P. 1": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:BOND III, LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Permira VI L.P. 1": {
+    "unit": "usd",
+    "value": 263957.0
+   },
+   "fund_value:BOND III, LP": {
+    "unit": "usd",
+    "value": 933556.0
+   },
+   "fund_value:Permira VI L.P. 1": {
+    "unit": "usd",
+    "value": 665936.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 60000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1599492.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.000484
+   },
+   "top_mover_1": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -59528.39
+   },
+   "top_mover_2": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 57301.53
+   },
+   "top_mover_3": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 56988.36
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 11377576.77
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 131700.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 2952.0
+   }
+  },
+  "std-juniper": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.081051
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.160805
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.11467
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.122502
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.039304
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.481668
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": 0.003688
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 54865.3
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 1160825.85
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 145406.1
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.051051
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.040805
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.03533
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": -0.027498
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.010696
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.018332
+   },
+   "entity_value:Isaac Juniper": {
+    "unit": "usd",
+    "value": 8134113.04
+   },
+   "entity_value:Isaac Juniper Individual": {
+    "unit": "usd",
+    "value": 1946026.84
+   },
+   "entity_value:Juniper Family Trust": {
+    "unit": "usd",
+    "value": 8953249.65
+   },
+   "entity_value:Juniper Family Trust Brokerage": {
+    "unit": "usd",
+    "value": 4919983.0
+   },
+   "entity_value:Juniper Joint Brokerage": {
+    "unit": "usd",
+    "value": 3422922.76
+   },
+   "entity_value:Juniper Real Holdings LLC": {
+    "unit": "usd",
+    "value": 5761809.5
+   },
+   "entity_value:Juniper Real Holdings LLC Brokerage": {
+    "unit": "usd",
+    "value": 3255376.5
+   },
+   "entity_value:Juniper Real Holdings LLC Private Investments": {
+    "unit": "usd",
+    "value": 2506433.0
+   },
+   "entity_value:Maya Juniper": {
+    "unit": "usd",
+    "value": 6188086.21
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.017447
+   },
+   "fund_calls_q:Advent Global Technology II Limited Partnership": {
+    "unit": "usd",
+    "value": 54865.3
+   },
+   "fund_calls_q:Ares Corporate Opportunities Fund V, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Arlington Capital Partners VI, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Advent Global Technology II Limited Partnership": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Ares Corporate Opportunities Fund V, L.P.": {
+    "unit": "usd",
+    "value": 145406.1
+   },
+   "fund_dists_q:Arlington Capital Partners VI, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Advent Global Technology II Limited Partnership": {
+    "unit": "usd",
+    "value": 582432.2
+   },
+   "fund_value:Ares Corporate Opportunities Fund V, L.P.": {
+    "unit": "usd",
+    "value": 366845.5
+   },
+   "fund_value:Arlington Capital Partners VI, L.P.": {
+    "unit": "usd",
+    "value": 805225.4
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 150000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1754503.1
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.021135
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 218787.66
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 119068.88
+   },
+   "top_mover_3": {
+    "ticker": "SPY",
+    "unit": "usd",
+    "value": 36811.43
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 14322199.25
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 238284.2
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 30996.7
+   }
+  },
+  "std-linden": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.06896
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.468956
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.06929
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.142257
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.049243
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.201294
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 164375.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 739895.14
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.01896
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.048956
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.03071
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.062257
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.000757
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.098706
+   },
+   "entity_value:Eleanor Linden": {
+    "unit": "usd",
+    "value": 10729279.01
+   },
+   "entity_value:Eleanor Linden IRA": {
+    "unit": "usd",
+    "value": 2432295.45
+   },
+   "entity_value:Linden Survivor Trust": {
+    "unit": "usd",
+    "value": 8296983.56
+   },
+   "entity_value:Linden Survivor Trust Brokerage": {
+    "unit": "usd",
+    "value": 6770671.56
+   },
+   "entity_value:Linden Survivor Trust Private Investments": {
+    "unit": "usd",
+    "value": 1526312.0
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": -0.006074
+   },
+   "fund_calls_q:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 164375.0
+   },
+   "fund_calls_q:Blackstone Capital Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Blackstone Capital Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:2SP I, L.P.": {
+    "unit": "usd",
+    "value": 1084005.0
+   },
+   "fund_value:Blackstone Capital Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 442307.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -450000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1526312.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.013184
+   },
+   "top_mover_1": {
+    "ticker": "XOM",
+    "unit": "usd",
+    "value": 72439.62
+   },
+   "top_mover_2": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -69559.1
+   },
+   "top_mover_3": {
+    "ticker": "LQD",
+    "unit": "usd",
+    "value": -45021.79
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 10729279.01
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 396837.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 0.0
+   }
+  },
+  "unf-elm": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.053043
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.29813
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.131572
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.158851
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.063094
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.29531
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.00711
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 90183.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 495221.92
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.023043
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.04813
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.018428
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.058851
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": 0.013094
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.12469
+   },
+   "entity_value:Elm Joint Brokerage": {
+    "unit": "usd",
+    "value": 3455864.15
+   },
+   "entity_value:Elm Ventures LLC": {
+    "unit": "usd",
+    "value": 7083071.86
+   },
+   "entity_value:Elm Ventures LLC Brokerage": {
+    "unit": "usd",
+    "value": 4611305.86
+   },
+   "entity_value:Elm Ventures LLC Private Investments": {
+    "unit": "usd",
+    "value": 2471766.0
+   },
+   "entity_value:Grace Elm": {
+    "unit": "usd",
+    "value": 3852853.63
+   },
+   "entity_value:Victor Elm": {
+    "unit": "usd",
+    "value": 5483326.65
+   },
+   "entity_value:Victor Elm Individual": {
+    "unit": "usd",
+    "value": 1630473.02
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": -0.003104
+   },
+   "fund_calls_q:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 90183.0
+   },
+   "fund_calls_q:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Accel-KKR Capital Partners VII, LP": {
+    "unit": "usd",
+    "value": 172004.4
+   },
+   "fund_value:American Industrial Partners Capital Fund VIII, L.P.": {
+    "unit": "usd",
+    "value": 816588.0
+   },
+   "fund_value:Carlyle Partners VII, L.P.": {
+    "unit": "usd",
+    "value": 494467.2
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": -60000.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 1483059.6
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": -0.010214
+   },
+   "top_mover_1": {
+    "ticker": "BND",
+    "unit": "usd",
+    "value": -40530.55
+   },
+   "top_mover_2": {
+    "ticker": "AGG",
+    "unit": "usd",
+    "value": -36774.71
+   },
+   "top_mover_3": {
+    "ticker": "VTI",
+    "unit": "usd",
+    "value": 27500.04
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 9336180.29
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 610663.2
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 72026.4
+   }
+  },
+  "unf-fir": {
+   "alloc_pct:Cash": {
+    "unit": "fraction",
+    "value": 0.035772
+   },
+   "alloc_pct:Fixed Income": {
+    "unit": "fraction",
+    "value": 0.060647
+   },
+   "alloc_pct:International Equity": {
+    "unit": "fraction",
+    "value": 0.089795
+   },
+   "alloc_pct:Private Equity": {
+    "unit": "fraction",
+    "value": 0.39495
+   },
+   "alloc_pct:Real Assets": {
+    "unit": "fraction",
+    "value": 0.026251
+   },
+   "alloc_pct:US Equity": {
+    "unit": "fraction",
+    "value": 0.392586
+   },
+   "alts_nav_as_of": {
+    "unit": "date",
+    "value": "2026-03-31"
+   },
+   "benchmark_return": {
+    "unit": "fraction",
+    "value": -0.002466
+   },
+   "calls_q": {
+    "unit": "usd",
+    "value": 145843.0
+   },
+   "cash_available": {
+    "unit": "usd",
+    "value": 361912.13
+   },
+   "cash_shortfall": {
+    "unit": "usd",
+    "value": 86068.87
+   },
+   "dists_q": {
+    "unit": "usd",
+    "value": 124563.0
+   },
+   "drift_pp:Cash": {
+    "unit": "fraction",
+    "value": 0.005772
+   },
+   "drift_pp:Fixed Income": {
+    "unit": "fraction",
+    "value": -0.059353
+   },
+   "drift_pp:International Equity": {
+    "unit": "fraction",
+    "value": -0.060205
+   },
+   "drift_pp:Private Equity": {
+    "unit": "fraction",
+    "value": 0.24495
+   },
+   "drift_pp:Real Assets": {
+    "unit": "fraction",
+    "value": -0.023749
+   },
+   "drift_pp:US Equity": {
+    "unit": "fraction",
+    "value": -0.107414
+   },
+   "entity_value:Fir Living Trust": {
+    "unit": "usd",
+    "value": 8802166.92
+   },
+   "entity_value:Fir Living Trust Brokerage": {
+    "unit": "usd",
+    "value": 4806392.92
+   },
+   "entity_value:Fir Living Trust Private Investments": {
+    "unit": "usd",
+    "value": 3995774.0
+   },
+   "entity_value:Hannah Fir": {
+    "unit": "usd",
+    "value": 10117171.62
+   },
+   "entity_value:Hannah Fir IRA": {
+    "unit": "usd",
+    "value": 1315004.7
+   },
+   "excess_return": {
+    "unit": "fraction",
+    "value": 0.023939
+   },
+   "fund_calls_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_calls_q:California Partners, L.P.": {
+    "unit": "usd",
+    "value": 145843.0
+   },
+   "fund_dists_q:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_dists_q:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 124563.0
+   },
+   "fund_dists_q:California Partners, L.P.": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "fund_value:Apollo Investment Fund X, L.P.": {
+    "unit": "usd",
+    "value": 1181761.0
+   },
+   "fund_value:Blackstone Core Equity Partners II, L.P.": {
+    "unit": "usd",
+    "value": 2034350.0
+   },
+   "fund_value:California Partners, L.P.": {
+    "unit": "usd",
+    "value": 779663.0
+   },
+   "net_flows_q": {
+    "unit": "usd",
+    "value": 0.0
+   },
+   "pe_value": {
+    "unit": "usd",
+    "value": 3995774.0
+   },
+   "quarter_return": {
+    "unit": "fraction",
+    "value": 0.021473
+   },
+   "top_mover_1": {
+    "ticker": "MSFT",
+    "unit": "usd",
+    "value": 132764.97
+   },
+   "top_mover_2": {
+    "ticker": "NVDA",
+    "unit": "usd",
+    "value": 50201.86
+   },
+   "top_mover_3": {
+    "ticker": "AAPL",
+    "unit": "usd",
+    "value": 42228.8
+   },
+   "total_value": {
+    "unit": "usd",
+    "value": 10117171.62
+   },
+   "unfunded_total": {
+    "unit": "usd",
+    "value": 1881602.0
+   },
+   "upcoming_calls": {
+    "unit": "usd",
+    "value": 447981.0
+   }
+  }
+ },
+ "variants": {}
+}

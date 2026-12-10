@@ -1,0 +1,8 @@
+{
+ "source": "https://www.calpers.ca.gov/investments/about-investment-office/investment-organization/pep-fund-performance",
+ "served_from": "https://www3.calpers.ca.gov/a/investments/about-investment-office/investment-organization/pep-fund-performance",
+ "fetched": "2026-12-10",
+ "as_of": "2026-03-31",
+ "funds": 485,
+ "note": "Remaining value = cash_out_and_remaining - cash_out. Figures are CalPERS's own, in dollars."
+}

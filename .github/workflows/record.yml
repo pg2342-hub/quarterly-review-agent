@@ -1,0 +1,45 @@
+name: record
+on:
+  workflow_dispatch:
+    inputs:
+      variants:
+        description: "guarded, baseline, or both (comma-separated); none = assemble and page only"
+        default: "guarded,baseline"
+      runs:
+        description: "How many runs to have on disk (recorded cases are reused when nothing changed)"
+        default: "1"
+      only:
+        description: "Comma-separated case ids (blank for all 25)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: run cases
+        if: inputs.variants != 'none'
+        run: python scripts/run_eval.py --variants "${{ inputs.variants }}" --runs ${{ inputs.runs }} --only "${{ inputs.only }}"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: assemble
+        if: always()
+        run: python scripts/assemble.py
+      - name: demo page
+        if: always() && hashFiles('scripts/build_demo.py') != ''
+        run: python scripts/build_demo.py
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs out
+          if [ -d docs ]; then git add docs; fi
+          git commit -m "Record runs and outputs" || echo "no change"
+          git pull --rebase
+          git push
