@@ -1,0 +1,5 @@
+variant,run,case,kind,shipped,pass,wrong_numbers,wrong_shipped,missing,uncited_prose_numbers,draft_wrong,repairs,tool_calls,rounds,cost_usd
+baseline,run1,dc-cedar,question,True,True,0,0,0,49,,0,11,7,0.0696
+baseline,run1,doc-alder,question,True,True,0,0,0,10,,0,3,2,0.0425
+guarded,run1,dc-cedar,question,True,True,0,0,0,0,0,1,9,6,0.1259
+guarded,run1,doc-alder,question,True,True,0,0,0,0,0,0,3,2,0.0277

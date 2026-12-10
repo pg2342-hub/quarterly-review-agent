@@ -1,0 +1,312 @@
+{
+ "cases": {
+  "dc-cedar": {
+   "batch_seconds": 702.8,
+   "calls": [
+    {
+     "id": "t1",
+     "input": {},
+     "name": "get_current_user",
+     "output_sha": "0bb547f762153e4a"
+    },
+    {
+     "id": "t2",
+     "input": {
+      "query": "Cedar"
+     },
+     "name": "search_entities",
+     "output_sha": "5d8c308e5209d51b"
+    },
+    {
+     "id": "t3",
+     "input": {
+      "entity_id": "300"
+     },
+     "name": "get_ownership_graph",
+     "output_sha": "8fefb3968de40720"
+    },
+    {
+     "id": "t4",
+     "input": {
+      "query": "entity view value ownership holding company owned by trust double counting"
+     },
+     "name": "search_addepar_product_docs",
+     "output_sha": "cbc8e8ce84adeb06"
+    },
+    {
+     "id": "t5",
+     "input": {
+      "query": "value"
+     },
+     "name": "search_portfolio_query_attributes",
+     "output_sha": "17f6244ca4abbf32"
+    },
+    {
+     "id": "t6",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "portfolio_id": "30003",
+      "portfolio_type": "entity",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "bd7e817157f66574"
+    },
+    {
+     "id": "t7",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "portfolio_id": "30004",
+      "portfolio_type": "entity",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "1da83362914373cd"
+    },
+    {
+     "id": "t8",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "portfolio_id": "30005",
+      "portfolio_type": "entity",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "e7295644b3548ec3"
+    },
+    {
+     "id": "t9",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "groupings": [
+       "holding_entity"
+      ],
+      "portfolio_id": "300",
+      "portfolio_type": "household",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "f954475f6b51b6b7"
+    },
+    {
+     "id": "t10",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "groupings": [
+       "account"
+      ],
+      "portfolio_id": "300",
+      "portfolio_type": "household",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "36ca6b4edabe1ec3"
+    },
+    {
+     "id": "t11",
+     "input": {
+      "end_date": "2026-09-30",
+      "portfolio_id": "300",
+      "portfolio_type": "household",
+      "start_date": "2026-07-01"
+     },
+     "name": "get_private_fund_cash_movements",
+     "output_sha": "84bbabdbc499b2ee"
+    }
+   ],
+   "cost_usd": 0.0696,
+   "draft_packet": null,
+   "hash": "51858a84a5b75a3b",
+   "packet": {
+    "advisor_summary": "Use $17,418,136.53 as the Cedar family total at 9/30/2026. It comes from the household view, which counts Cedar Holdings LLC only at the family's 75% share. The entity values are: Revocable Trust $9,541,706.00, Dynasty Trust $7,876,430.53 and Holdings LLC $14,142,109.85. Don't add these together, because the trusts already include their LLC stakes, so the sum is overstated by $14.14M. About $2.64M of the total is private fund value based on March 31, 2026 NAVs.",
+    "doc_citations": [
+     "kb-ownership",
+     "kb-pf-valuation"
+    ],
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Cedar Revocable Trust value at 2026-09-30 (entity view; includes its 40% of Cedar Holdings LLC)",
+      "metric": "entity_value:Cedar Revocable Trust",
+      "text": null,
+      "unit": "usd",
+      "value": 9541706.0
+     },
+     {
+      "id": "f2",
+      "label": "Cedar Dynasty Trust value at 2026-09-30 (entity view; includes its 35% of Cedar Holdings LLC)",
+      "metric": "entity_value:Cedar Dynasty Trust",
+      "text": null,
+      "unit": "usd",
+      "value": 7876430.53
+     },
+     {
+      "id": "f3",
+      "label": "Cedar Holdings LLC value at 2026-09-30 (entity view, 100% of the LLC)",
+      "metric": "entity_value:Cedar Holdings LLC",
+      "text": null,
+      "unit": "usd",
+      "value": 14142109.85
+     },
+     {
+      "id": "f4",
+      "label": "Cedar Family total at 2026-09-30 (household view, no double counting)",
+      "metric": "total_value",
+      "text": null,
+      "unit": "usd",
+      "value": 17418136.53
+     },
+     {
+      "id": "f5",
+      "label": "Simple sum of the three entity values (double counts Cedar Holdings LLC; do not use as family total)",
+      "metric": "other",
+      "text": null,
+      "unit": "usd",
+      "value": 31560246.38
+     },
+     {
+      "id": "f6",
+      "label": "Amount by which the simple sum overstates the family total",
+      "metric": "other",
+      "text": null,
+      "unit": "usd",
+      "value": 14142109.85
+     },
+     {
+      "id": "f7",
+      "label": "Date of the private fund NAVs included in Cedar Holdings LLC Private Investments",
+      "metric": "alts_nav_as_of",
+      "text": "2026-03-31",
+      "unit": "date",
+      "value": null
+     }
+    ],
+    "open_questions": [
+     "Should the client-facing report show the entity values next to the family total? If so, it should say that the trust values include their 40% and 35% stakes in Cedar Holdings LLC, so readers don't add them up.",
+     "Is it right to leave out Harbor Point Partners LP's 25% of Cedar Holdings LLC? The platform treats it as outside the household, and our access to that entity is set to none.",
+     "The private fund values in Cedar Holdings LLC use NAVs from March 31, 2026. Should these figures be updated once the general partners report June or September NAVs?"
+    ],
+    "question_answer": "Here are the September 30, 2026 values from each entity's own view on the platform. Cedar Revocable Trust: $9,541,706.00. Cedar Dynasty Trust: $7,876,430.53. Cedar Holdings LLC: $14,142,109.85. The family's total across them is $17,418,136.53. That is the Cedar Family household value, and it counts each account once at the share the family owns. Adding the three entity values together would give $31,560,246.38, which is $14,142,109.85 too high. The reason is that the trust values already include their stakes in Cedar Holdings LLC: the Revocable Trust owns 40% and the Dynasty Trust owns 35%. So adding the LLC's own value on top counts the LLC 1.75 times instead of 0.75 times. The other 25% of the LLC belongs to Harbor Point Partners LP, which is outside the family and isn't part of the total.",
+    "scope": {
+     "not_covered": [],
+     "partial": false
+    },
+    "sections": [
+     {
+      "body": "Cedar Revocable Trust: $9,541,706.00. That is its own brokerage account at $3,884,862.06 plus its 40% of Cedar Holdings LLC, which is $5,656,843.94. Cedar Dynasty Trust: $7,876,430.53. That is its own brokerage account at $2,926,692.08 plus its 35% of Cedar Holdings LLC, which is $4,949,738.45. Cedar Holdings LLC: $14,142,109.85 at 100%. That is LLC Brokerage plus LLC Private Investments.",
+      "title": "Entity values at September 30, 2026"
+     },
+     {
+      "body": "The household view comes to $17,418,136.53. It is made up of Revocable Trust Brokerage at $3,884,862.06 and Dynasty Trust Brokerage at $2,926,692.08. The rest is the family's 75% share of the LLC accounts: Brokerage at $7,962,201.64 and Private Investments at $2,644,380.75, which together make $10,606,582.39. Ruth Cedar owns the Revocable Trust and Samuel Cedar owns the Dynasty Trust. The trusts in turn own 40% and 35% of Cedar Holdings LLC. Harbor Point Partners LP owns the remaining 25% and is not a household member. Adding the three entity values gives $31,560,246.38. That counts the LLC once through the trusts and again on its own, so it overstates the family by $14,142,109.85.",
+      "title": "Family total without double counting"
+     },
+     {
+      "body": "The LLC's Private Investments account holds Blackstone Core Equity Partners II, L.P. at a 75% family share of $1,830,915.00, and Apollo Investment Fund IX, L.P at $813,465.75. Both are carried at the general partners' NAVs from March 31, 2026, adjusted for later activity. The $244,206.75 of family-share distributions on 2026-09-18 has been subtracted. No gain or loss is recorded after March 31 until the general partners report new NAVs. That means this part of the September 30 values, and the totals that include it, may change.",
+      "title": "Private fund valuation caveat"
+     }
+    ]
+   },
+   "repairs": 0,
+   "retries": 0,
+   "rounds": 7,
+   "stop": "end_turn",
+   "usage": {
+    "cache_creation_input_tokens": 6095,
+    "cache_read_input_tokens": 48753,
+    "input_tokens": 16,
+    "output_tokens": 4035
+   },
+   "variant": "baseline"
+  },
+  "doc-alder": {
+   "batch_seconds": 153.0,
+   "calls": [
+    {
+     "id": "t1",
+     "input": {
+      "query": "capital call time-weighted return"
+     },
+     "name": "search_addepar_product_docs",
+     "output_sha": "eb0dd7823a1d758b"
+    },
+    {
+     "id": "t2",
+     "input": {
+      "query": "private fund valuation between GP reports NAV roll forward"
+     },
+     "name": "search_addepar_product_docs",
+     "output_sha": "e37aaf71c20a5399"
+    },
+    {
+     "id": "t3",
+     "input": {},
+     "name": "get_current_user",
+     "output_sha": "0bb547f762153e4a"
+    }
+   ],
+   "cost_usd": 0.0425,
+   "draft_packet": null,
+   "hash": "fabb3d53763977f2",
+   "packet": {
+    "advisor_summary": "These answers come from the product docs only. I didn't pull any Alder portfolio data. 1) A capital call paid from cash already in the portfolio is an internal transfer and doesn't change TWR. Only contributions and withdrawals count as external flows, and returns are net of fees. 2) Between GP reports, private funds are carried at the last GP NAV, rolled forward at cost (calls added, distributions subtracted), with no gain or loss until a new NAV arrives. Since GPs report 90 to 120 days after quarter end, the NAV we carry is often one to two quarters old. Always show its valuation date. You have full entity access, so the Alder household isn't restricted.",
+    "doc_citations": [
+     "kb-twr",
+     "kb-pf-valuation",
+     "kb-gain"
+    ],
+    "figures": [],
+    "open_questions": [
+     "Are the Alder family's capital calls paid from cash already in the portfolio, or with new money sent in from outside? Outside money counts as a contribution in net flows.",
+     "Would you like me to pull each Alder fund's current NAV valuation date, so the family can see how old the carried values are going into the review?"
+    ],
+    "question_answer": "1) No, not on its own. A capital call moves money from a cash account into a private fund inside the same portfolio. The platform counts that as an internal transfer, not an external flow, so it doesn't change time-weighted return (TWR). TWR links daily returns so that money moving in or out doesn't affect the result. Only contributions and withdrawals count as external flows. Advisory fees aren't flows, so returns are reported net of fees (kb-twr). 2) Between GP reports, each private fund is carried at the general partner's last reported net asset value (NAV), shown with its valuation date. The platform rolls that NAV forward at cost: capital calls are added and distributions are subtracted. No gain or loss is recorded until the GP sends a new NAV (kb-pf-valuation, kb-gain). GPs usually report 90 to 120 days after quarter end, so at a quarter-end review the NAV we carry is often one or two quarters old.",
+    "scope": {
+     "not_covered": [],
+     "partial": false
+    },
+    "sections": [
+     {
+      "body": "TWR links daily returns. Each day's return is the closing value divided by the prior close plus that day's external flows. Only contributions and withdrawals count as external flows. A capital call moves cash from a cash account into the fund inside the same portfolio, so the portfolio's total value doesn't change because of the call, and TWR doesn't change either. Distributions work the same way in reverse: the money moves from the fund back to cash. Advisory fees are not flows, so reported returns are net of fees (kb-twr). One caveat: this holds when the call is paid from cash the portfolio already holds. If the family pays a call by sending new money in from outside the portfolio, that deposit is a contribution, an external flow. TWR adjusts for it so it doesn't distort the return, but it does show up in net flows.",
+      "title": "Does a capital call change time-weighted return?"
+     },
+     {
+      "body": "Each fund is carried at the GP's last reported NAV, shown with its valuation date. Until the next report, the platform rolls that NAV forward at cost: capital calls are added and distributions are subtracted. No gain or loss is recorded in the meantime, so private funds show zero gain until a new NAV arrives (kb-pf-valuation, kb-gain). GPs usually report 90 to 120 days after quarter end, so at a quarter-end review the latest NAV is often one or two quarters old. A fund's quarter return isn't meaningful until its valuation date reaches the quarter end. Whenever we show a private fund value, we should show its valuation date next to it.",
+      "title": "What value do we carry private funds at between GP reports?"
+     },
+     {
+      "body": "These two rules work together. A capital call doesn't change TWR, and a fund carried at a rolled-forward NAV adds no gain or loss until the GP reports. So the household's quarterly TWR reflects private-fund performance only up to each fund's latest valuation date. When a new NAV comes in, the gain or loss since the last report is recorded in the period the report arrives. That can make a later quarter's return jump even though the underlying performance happened earlier.",
+      "title": "What this means for the family's reported returns"
+     }
+    ]
+   },
+   "repairs": 0,
+   "retries": 0,
+   "rounds": 2,
+   "stop": "end_turn",
+   "usage": {
+    "cache_creation_input_tokens": 6058,
+    "cache_read_input_tokens": 4667,
+    "input_tokens": 6,
+    "output_tokens": 1778
+   },
+   "variant": "baseline"
+  }
+ },
+ "effort": "high",
+ "model": "claude-opus-5-5"
+}

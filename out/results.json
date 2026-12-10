@@ -4190,5 +4190,142 @@
    }
   }
  },
- "variants": {}
+ "variants": {
+  "baseline": {
+   "runs": {
+    "run1": {
+     "cases": {
+      "dc-cedar": {
+       "batch_seconds": 702.8,
+       "case": "dc-cedar",
+       "cost_usd": 0.0696,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 7,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 11,
+       "uncited_prose_numbers": 49,
+       "usage": {
+        "cache_creation_input_tokens": 6095,
+        "cache_read_input_tokens": 48753,
+        "input_tokens": 16,
+        "output_tokens": 4035
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "doc-alder": {
+       "batch_seconds": 153.0,
+       "case": "doc-alder",
+       "cost_usd": 0.0425,
+       "draft_findings": null,
+       "draft_wrong": null,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 2,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 3,
+       "uncited_prose_numbers": 10,
+       "usage": {
+        "cache_creation_input_tokens": 6058,
+        "cache_read_input_tokens": 4667,
+        "input_tokens": 6,
+        "output_tokens": 1778
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      }
+     },
+     "cost_usd": 0.1121,
+     "held": 0,
+     "passed": 2,
+     "shipped": 2,
+     "uncited_prose_numbers": 59,
+     "wrong_in_drafts": null,
+     "wrong_shipped": 0
+    }
+   },
+   "wrong_shipped_total": 0
+  },
+  "guarded": {
+   "runs": {
+    "run1": {
+     "cases": {
+      "dc-cedar": {
+       "batch_seconds": 580.6,
+       "case": "dc-cedar",
+       "cost_usd": 0.1259,
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 1,
+       "rounds": 6,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 9,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 13411,
+        "cache_read_input_tokens": 39600,
+        "input_tokens": 16,
+        "output_tokens": 6830
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      },
+      "doc-alder": {
+       "batch_seconds": 153.0,
+       "case": "doc-alder",
+       "cost_usd": 0.0277,
+       "draft_findings": 0,
+       "draft_wrong": 0,
+       "findings": [],
+       "kind": "question",
+       "missing": 0,
+       "other_findings": 0,
+       "pass": true,
+       "repairs": 0,
+       "rounds": 2,
+       "shipped": true,
+       "stop": "end_turn",
+       "tool_calls": 3,
+       "uncited_prose_numbers": 0,
+       "usage": {
+        "cache_creation_input_tokens": 1566,
+        "cache_read_input_tokens": 10388,
+        "input_tokens": 6,
+        "output_tokens": 2041
+       },
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
+      }
+     },
+     "cost_usd": 0.1536,
+     "held": 0,
+     "passed": 2,
+     "shipped": 2,
+     "uncited_prose_numbers": 0,
+     "wrong_in_drafts": 0,
+     "wrong_shipped": 0
+    }
+   },
+   "wrong_shipped_total": 0
+  }
+ }
 }

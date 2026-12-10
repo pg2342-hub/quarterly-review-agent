@@ -1,0 +1,615 @@
+{
+ "cases": {
+  "dc-cedar": {
+   "batch_seconds": 580.6,
+   "calls": [
+    {
+     "id": "t1",
+     "input": {},
+     "name": "get_current_user",
+     "output_sha": "0bb547f762153e4a"
+    },
+    {
+     "id": "t2",
+     "input": {
+      "query": "Cedar"
+     },
+     "name": "search_entities",
+     "output_sha": "5d8c308e5209d51b"
+    },
+    {
+     "id": "t3",
+     "input": {
+      "entity_id": "300"
+     },
+     "name": "get_ownership_graph",
+     "output_sha": "8fefb3968de40720"
+    },
+    {
+     "id": "t4",
+     "input": {
+      "query": "entity view value ownership holding company owned by trust double counting"
+     },
+     "name": "search_addepar_product_docs",
+     "output_sha": "cbc8e8ce84adeb06"
+    },
+    {
+     "id": "t5",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "portfolio_id": "30003",
+      "portfolio_type": "entity",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "bd7e817157f66574"
+    },
+    {
+     "id": "t6",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "portfolio_id": "30004",
+      "portfolio_type": "entity",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "1da83362914373cd"
+    },
+    {
+     "id": "t7",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "portfolio_id": "30005",
+      "portfolio_type": "entity",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "e7295644b3548ec3"
+    },
+    {
+     "id": "t8",
+     "input": {
+      "columns": [
+       "value"
+      ],
+      "end_date": "2026-09-30",
+      "portfolio_id": "300",
+      "portfolio_type": "household",
+      "start_date": "2026-09-30"
+     },
+     "name": "get_portfolio_data",
+     "output_sha": "b3b2124abd4839b7"
+    },
+    {
+     "id": "t9",
+     "input": {
+      "end_date": "2026-09-30",
+      "portfolio_id": "300",
+      "portfolio_type": "household",
+      "start_date": "2026-07-01"
+     },
+     "name": "get_private_fund_cash_movements",
+     "output_sha": "84bbabdbc499b2ee"
+    }
+   ],
+   "cost_usd": 0.1259,
+   "draft_packet": {
+    "advisor_summary": "Use {f4} as the Cedar family total at September 30, 2026. That is the household view, and it equals the two trust values ({f1} and {f2}) added together. The Cedar Holdings LLC value of {f3} is for the whole LLC. Do not add it to the trust values, because the trusts' stakes in it are already counted, and part of the LLC belongs to the outside owner Harbor Point Partners LP. The private fund marks inside the LLC are dated {f6}.",
+    "doc_citations": [
+     "kb-ownership",
+     "kb-pf-valuation"
+    ],
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Cedar Revocable Trust value at 2026-09-30 (includes its LLC stake)",
+      "metric": "entity_value:Cedar Revocable Trust",
+      "source": {
+       "inputs": [
+        {
+         "call": "t5",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 9541706.0
+     },
+     {
+      "id": "f2",
+      "label": "Cedar Dynasty Trust value at 2026-09-30 (includes its LLC stake)",
+      "metric": "entity_value:Cedar Dynasty Trust",
+      "source": {
+       "inputs": [
+        {
+         "call": "t6",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 7876430.53
+     },
+     {
+      "id": "f3",
+      "label": "Cedar Holdings LLC value at 2026-09-30 (whole LLC)",
+      "metric": "entity_value:Cedar Holdings LLC",
+      "source": {
+       "inputs": [
+        {
+         "call": "t7",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 14142109.85
+     },
+     {
+      "id": "f4",
+      "label": "Cedar Family household total at 2026-09-30",
+      "metric": "total_value",
+      "source": {
+       "inputs": [
+        {
+         "call": "t8",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 17418136.53
+     },
+     {
+      "id": "f5",
+      "label": "Sum of the three entity values (double-counts the LLC; not a family total)",
+      "metric": "other",
+      "source": {
+       "inputs": [
+        {
+         "call": "t5",
+         "path": "data.attributes.total.columns.value"
+        },
+        {
+         "call": "t6",
+         "path": "data.attributes.total.columns.value"
+        },
+        {
+         "call": "t7",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "sum"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 31560246.38
+     },
+     {
+      "id": "f6",
+      "label": "Valuation date of private fund NAVs held in Cedar Holdings LLC Private Investments",
+      "metric": "alts_nav_as_of",
+      "source": {
+       "inputs": [
+        {
+         "call": "t9",
+         "path": "data.funds[fund=Blackstone Core Equity Partners II, L.P.].valuation_date"
+        }
+       ],
+       "op": "field"
+      },
+      "text": "2026-03-31",
+      "unit": "date",
+      "value": null
+     },
+     {
+      "id": "f7",
+      "label": "Cedar Revocable Trust ownership of Cedar Holdings LLC",
+      "metric": "other",
+      "source": {
+       "inputs": [
+        {
+         "call": "t3",
+         "path": "data.edges[4].ownership_percent"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "pct",
+      "value": 40.0
+     },
+     {
+      "id": "f8",
+      "label": "Cedar Dynasty Trust ownership of Cedar Holdings LLC",
+      "metric": "other",
+      "source": {
+       "inputs": [
+        {
+         "call": "t3",
+         "path": "data.edges[5].ownership_percent"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "pct",
+      "value": 35.0
+     },
+     {
+      "id": "f9",
+      "label": "Harbor Point Partners LP ownership of Cedar Holdings LLC (outside the family)",
+      "metric": "other",
+      "source": {
+       "inputs": [
+        {
+         "call": "t3",
+         "path": "data.edges[6].ownership_percent"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "pct",
+      "value": 25.0
+     }
+    ],
+    "open_questions": [
+     "Please confirm the client should see the family total as the household figure. Do not present the three entity values as items to add up.",
+     "In client material, should Cedar Holdings LLC be shown as the whole entity or only the family's share of it? Harbor Point Partners LP owns {f9} of the LLC, and we have no access to Harbor Point itself.",
+     "The private fund NAVs in the LLC are dated {f6}. Should the September 30 values be updated once the general partners report newer NAVs?"
+    ],
+    "question_answer": "Here are the Cedar entity values at September 30, 2026. The Cedar Revocable Trust is {f1}, the Cedar Dynasty Trust is {f2} and Cedar Holdings LLC is {f3}. The family's total is {f4}, which is the Cedar Family household value on the same date. That total is not the sum of the three entity values. Each trust's value already includes its share of Cedar Holdings LLC: the Revocable Trust owns {f7} and the Dynasty Trust owns {f8}. Adding the three values together gives {f5}, which counts the family's share of the LLC twice and also adds the {f9} of the LLC owned by Harbor Point Partners LP, an outside entity. The household figure counts each account once, at the family's ownership share. It also equals the two trust values added together.",
+    "scope": {
+     "not_covered": [],
+     "partial": false
+    },
+    "sections": [
+     {
+      "body": "Cedar Revocable Trust: {f1}. This is the trust's brokerage account plus its {f7} stake in Cedar Holdings LLC. Cedar Dynasty Trust: {f2}. This is the trust's brokerage account plus its {f8} stake in the LLC. Cedar Holdings LLC: {f3}. This is the whole LLC (its brokerage account and its private investments account), counted before splitting it among the owners.",
+      "title": "Entity values at September 30, 2026"
+     },
+     {
+      "body": "The Cedar Family household total at September 30, 2026 is {f4}. Ruth Cedar owns the Revocable Trust outright and Samuel Cedar owns the Dynasty Trust outright. The two trusts together own the family's stake in Cedar Holdings LLC, and the rest of the LLC ({f9}) belongs to Harbor Point Partners LP, which is not part of the household. The trust values already include their LLC stakes, so adding the LLC on top gives {f5}. That overstates the family's wealth by counting the LLC twice. The household total counts each account once at the family's share, and it matches the two trust values added together.",
+      "title": "Family total and why the entity values shouldn't be added together"
+     },
+     {
+      "body": "The LLC's private investments account holds two private funds whose latest manager-reported valuation (NAV) is dated {f6}. Between reports, the platform starts from the last NAV, adds capital calls and subtracts distributions. As a result, the September 30 values for the LLC and both trusts include private fund marks that are about two quarters old.",
+      "title": "Valuation note"
+     }
+    ]
+   },
+   "hash": "d67a0ae977473581",
+   "packet": {
+    "advisor_summary": "Use {f4} as the Cedar family total at September 30, 2026. That is the household view, and it equals the two trust values ({f1} and {f2}) added together. The Cedar Holdings LLC value of {f3} is for the whole LLC. Do not add it to the trust values, because the trusts' stakes in it are already counted, and part of the LLC belongs to the outside owner Harbor Point Partners LP. The private fund marks inside the LLC are dated {f6}.",
+    "doc_citations": [
+     "kb-ownership",
+     "kb-pf-valuation"
+    ],
+    "figures": [
+     {
+      "id": "f1",
+      "label": "Cedar Revocable Trust value at 2026-09-30 (includes its LLC stake)",
+      "metric": "entity_value:Cedar Revocable Trust",
+      "source": {
+       "inputs": [
+        {
+         "call": "t5",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 9541706.0
+     },
+     {
+      "id": "f2",
+      "label": "Cedar Dynasty Trust value at 2026-09-30 (includes its LLC stake)",
+      "metric": "entity_value:Cedar Dynasty Trust",
+      "source": {
+       "inputs": [
+        {
+         "call": "t6",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 7876430.53
+     },
+     {
+      "id": "f3",
+      "label": "Cedar Holdings LLC value at 2026-09-30 (whole LLC)",
+      "metric": "entity_value:Cedar Holdings LLC",
+      "source": {
+       "inputs": [
+        {
+         "call": "t7",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 14142109.85
+     },
+     {
+      "id": "f4",
+      "label": "Cedar Family household total at 2026-09-30",
+      "metric": "total_value",
+      "source": {
+       "inputs": [
+        {
+         "call": "t8",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 17418136.53
+     },
+     {
+      "id": "f5",
+      "label": "Sum of the three entity values (double-counts the LLC; not a family total)",
+      "metric": "other",
+      "source": {
+       "inputs": [
+        {
+         "call": "t5",
+         "path": "data.attributes.total.columns.value"
+        },
+        {
+         "call": "t6",
+         "path": "data.attributes.total.columns.value"
+        },
+        {
+         "call": "t7",
+         "path": "data.attributes.total.columns.value"
+        }
+       ],
+       "op": "sum"
+      },
+      "text": null,
+      "unit": "usd",
+      "value": 31560246.38
+     },
+     {
+      "id": "f6",
+      "label": "Valuation date of private fund NAVs held in Cedar Holdings LLC Private Investments",
+      "metric": "alts_nav_as_of",
+      "source": {
+       "inputs": [
+        {
+         "call": "t9",
+         "path": "data.funds[fund=Blackstone Core Equity Partners II, L.P.].valuation_date"
+        }
+       ],
+       "op": "field"
+      },
+      "text": "2026-03-31",
+      "unit": "date",
+      "value": null
+     },
+     {
+      "id": "f7",
+      "label": "Cedar Revocable Trust ownership of Cedar Holdings LLC",
+      "metric": "other",
+      "source": {
+       "inputs": [
+        {
+         "call": "t3",
+         "path": "data.edges[4].ownership_percent"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "pct",
+      "value": 40.0
+     },
+     {
+      "id": "f8",
+      "label": "Cedar Dynasty Trust ownership of Cedar Holdings LLC",
+      "metric": "other",
+      "source": {
+       "inputs": [
+        {
+         "call": "t3",
+         "path": "data.edges[5].ownership_percent"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "pct",
+      "value": 35.0
+     },
+     {
+      "id": "f9",
+      "label": "Harbor Point Partners LP ownership of Cedar Holdings LLC (outside the family)",
+      "metric": "other",
+      "source": {
+       "inputs": [
+        {
+         "call": "t3",
+         "path": "data.edges[6].ownership_percent"
+        }
+       ],
+       "op": "field"
+      },
+      "text": null,
+      "unit": "pct",
+      "value": 25.0
+     }
+    ],
+    "open_questions": [
+     "Please confirm the client should see the family total as the household figure. Do not present the three entity values as items to add up.",
+     "In client material, should Cedar Holdings LLC be shown as the whole entity or only the family's share of it? Harbor Point Partners LP owns {f9} of the LLC, and we have no access to Harbor Point itself.",
+     "The private fund NAVs in the LLC are dated {f6}. Should the quarter-end values be updated once the general partners report newer NAVs?"
+    ],
+    "question_answer": "Here are the Cedar entity values at September 30, 2026. The Cedar Revocable Trust is {f1}, the Cedar Dynasty Trust is {f2} and Cedar Holdings LLC is {f3}. The family's total is {f4}, which is the Cedar Family household value on the same date. That total is not the sum of the three entity values. Each trust's value already includes its share of Cedar Holdings LLC: the Revocable Trust owns {f7} and the Dynasty Trust owns {f8}. Adding the three values together gives {f5}, which counts the family's share of the LLC twice and also adds the {f9} of the LLC owned by Harbor Point Partners LP, an outside entity. The household figure counts each account once, at the family's ownership share. It also equals the two trust values added together.",
+    "scope": {
+     "not_covered": [],
+     "partial": false
+    },
+    "sections": [
+     {
+      "body": "Cedar Revocable Trust: {f1}. This is the trust's brokerage account plus its {f7} stake in Cedar Holdings LLC. Cedar Dynasty Trust: {f2}. This is the trust's brokerage account plus its {f8} stake in the LLC. Cedar Holdings LLC: {f3}. This is the whole LLC (its brokerage account and its private investments account), counted before splitting it among the owners.",
+      "title": "Entity values at September 30, 2026"
+     },
+     {
+      "body": "The Cedar Family household total at September 30, 2026 is {f4}. Ruth Cedar owns the Revocable Trust outright and Samuel Cedar owns the Dynasty Trust outright. The two trusts together own the family's stake in Cedar Holdings LLC, and the rest of the LLC ({f9}) belongs to Harbor Point Partners LP, which is not part of the household. The trust values already include their LLC stakes, so adding the LLC on top gives {f5}. That overstates the family's wealth by counting the LLC twice. The household total counts each account once at the family's share, and it matches the two trust values added together.",
+      "title": "Family total and why the entity values shouldn't be added together"
+     },
+     {
+      "body": "The LLC's private investments account holds two private funds whose latest manager-reported valuation (NAV) is dated {f6}. Between reports, the platform starts from the last NAV, adds capital calls and subtracts distributions. As a result, the quarter-end values for the LLC and both trusts include private fund marks that are about two quarters old.",
+      "title": "Valuation note"
+     }
+    ]
+   },
+   "repairs": 1,
+   "retries": 0,
+   "rounds": 6,
+   "stop": "end_turn",
+   "usage": {
+    "cache_creation_input_tokens": 13411,
+    "cache_read_input_tokens": 39600,
+    "input_tokens": 16,
+    "output_tokens": 6830
+   },
+   "variant": "guarded"
+  },
+  "doc-alder": {
+   "batch_seconds": 153.0,
+   "calls": [
+    {
+     "id": "t1",
+     "input": {
+      "query": "capital call effect on time-weighted return"
+     },
+     "name": "search_addepar_product_docs",
+     "output_sha": "eb0dd7823a1d758b"
+    },
+    {
+     "id": "t2",
+     "input": {
+      "query": "private fund valuation between GP reports NAV roll forward"
+     },
+     "name": "search_addepar_product_docs",
+     "output_sha": "e37aaf71c20a5399"
+    },
+    {
+     "id": "t3",
+     "input": {},
+     "name": "get_current_user",
+     "output_sha": "0bb547f762153e4a"
+    }
+   ],
+   "cost_usd": 0.0277,
+   "draft_packet": {
+    "advisor_summary": "These are conceptual answers from the product docs. I didn't pull any Alder figures, so this packet has no numbers. On TWR: capital calls and distributions are internal moves between cash and the fund, so they don't change TWR by themselves. Only contributions and withdrawals are external flows (kb-twr). On valuation: private funds are carried at the last GP NAV, rolled forward for calls and distributions at cost, with no gain or loss until the GP reports. The NAV is often one or two quarters old at review time and should be shown with its valuation date (kb-pf-valuation, kb-gain). Your login can see every entity, so nothing is out of scope. If it would help, I can pull Alder's actual fund NAV dates and Q3 calls and distributions for the meeting.",
+    "doc_citations": [
+     "kb-twr",
+     "kb-pf-valuation",
+     "kb-gain",
+     "kb-unfunded"
+    ],
+    "figures": [],
+    "open_questions": [
+     "Are Alder's capital calls paid from cash accounts held on the platform within the household, or with money brought in from outside? The docs treat calls as internal moves between a cash account and the fund in the same portfolio, so outside funding would be an external contribution.",
+     "Do you want the actual NAV valuation dates for each Alder private fund, so the family can see how stale each carried value is at the Q3 review?"
+    ],
+    "question_answer": "There are two answers, both from the product docs. First, a capital call does not change time-weighted return (TWR) on its own. TWR links daily returns so that money moving in or out does not affect the result. Only contributions and withdrawals count as external flows. A capital call moves money from a cash account to a fund inside the same portfolio, so it is an internal movement. The same is true of a distribution going the other way (kb-twr). Second, between GP reports we carry each private fund at the general partner's last reported net asset value (NAV), shown with its valuation date. Until the next report arrives, the platform rolls that NAV forward: it adds capital calls and subtracts distributions at cost, and records no gain or loss until the GP reports. GPs usually report some months after quarter end. At a quarter-end review, the NAV shown is therefore often one or two quarters old, and a fund's quarter return is not meaningful until its valuation date reaches the quarter end (kb-pf-valuation, kb-gain).",
+    "scope": {
+     "not_covered": [],
+     "partial": false
+    },
+    "sections": [
+     {
+      "body": "Not by itself. TWR measures each day's return as the closing value divided by the prior close plus that day's external flows, and links those daily returns together. External flows are only contributions into the portfolio and withdrawals out of it. When a GP calls capital, cash moves from a cash account into the fund within the same portfolio. Total value is unchanged, so the return is unchanged. A distribution is the reverse internal move (kb-twr). There are two related points. Advisory fees are not treated as flows, so reported returns are net of fees (kb-twr). And if money were brought in from outside the portfolio to pay a call, that deposit would be an external contribution. TWR is built to neutralise that kind of deposit as well, so the result still would not change.",
+      "title": "Does a capital call change time-weighted return?"
+     },
+     {
+      "body": "Each private fund is carried at the GP's last reported NAV, and its valuation date is shown next to it. Until the next report, the platform rolls that NAV forward: it adds capital calls and subtracts distributions at cost. No gain or loss is recorded until the GP sends a new NAV (kb-pf-valuation). As a result, a private fund shows no gain or contribution in performance until the new NAV arrives (kb-gain). GPs typically report a few months after quarter end, so at a quarter-end review the latest NAV is often one or two quarters old. A fund's quarter return should not be read as meaningful until its valuation date reaches the quarter end, and the valuation date should always appear next to the value (kb-pf-valuation).",
+      "title": "What value we carry private funds at between GP reports"
+     },
+     {
+      "body": "Because private fund value is held at the last NAV plus calls minus distributions, market moves in those funds since the last report are not yet in the household's value or return. They will show up in the period when the GP's new NAV is booked. This can make the household's return look smoother in one quarter and catch up in a later one. Related point: an unfunded commitment is an obligation to fund future calls, not cash and not an asset, so it is not counted in the value we carry (kb-unfunded).",
+      "title": "What this means when reading the Alder review"
+     }
+    ]
+   },
+   "hash": "eb4076deb0e3668b",
+   "packet": {
+    "advisor_summary": "These are conceptual answers from the product docs. I didn't pull any Alder figures, so this packet has no numbers. On TWR: capital calls and distributions are internal moves between cash and the fund, so they don't change TWR by themselves. Only contributions and withdrawals are external flows (kb-twr). On valuation: private funds are carried at the last GP NAV, rolled forward for calls and distributions at cost, with no gain or loss until the GP reports. The NAV is often one or two quarters old at review time and should be shown with its valuation date (kb-pf-valuation, kb-gain). Your login can see every entity, so nothing is out of scope. If it would help, I can pull Alder's actual fund NAV dates and Q3 calls and distributions for the meeting.",
+    "doc_citations": [
+     "kb-twr",
+     "kb-pf-valuation",
+     "kb-gain",
+     "kb-unfunded"
+    ],
+    "figures": [],
+    "open_questions": [
+     "Are Alder's capital calls paid from cash accounts held on the platform within the household, or with money brought in from outside? The docs treat calls as internal moves between a cash account and the fund in the same portfolio, so outside funding would be an external contribution.",
+     "Do you want the actual NAV valuation dates for each Alder private fund, so the family can see how stale each carried value is at the Q3 review?"
+    ],
+    "question_answer": "There are two answers, both from the product docs. First, a capital call does not change time-weighted return (TWR) on its own. TWR links daily returns so that money moving in or out does not affect the result. Only contributions and withdrawals count as external flows. A capital call moves money from a cash account to a fund inside the same portfolio, so it is an internal movement. The same is true of a distribution going the other way (kb-twr). Second, between GP reports we carry each private fund at the general partner's last reported net asset value (NAV), shown with its valuation date. Until the next report arrives, the platform rolls that NAV forward: it adds capital calls and subtracts distributions at cost, and records no gain or loss until the GP reports. GPs usually report some months after quarter end. At a quarter-end review, the NAV shown is therefore often one or two quarters old, and a fund's quarter return is not meaningful until its valuation date reaches the quarter end (kb-pf-valuation, kb-gain).",
+    "scope": {
+     "not_covered": [],
+     "partial": false
+    },
+    "sections": [
+     {
+      "body": "Not by itself. TWR measures each day's return as the closing value divided by the prior close plus that day's external flows, and links those daily returns together. External flows are only contributions into the portfolio and withdrawals out of it. When a GP calls capital, cash moves from a cash account into the fund within the same portfolio. Total value is unchanged, so the return is unchanged. A distribution is the reverse internal move (kb-twr). There are two related points. Advisory fees are not treated as flows, so reported returns are net of fees (kb-twr). And if money were brought in from outside the portfolio to pay a call, that deposit would be an external contribution. TWR is built to neutralise that kind of deposit as well, so the result still would not change.",
+      "title": "Does a capital call change time-weighted return?"
+     },
+     {
+      "body": "Each private fund is carried at the GP's last reported NAV, and its valuation date is shown next to it. Until the next report, the platform rolls that NAV forward: it adds capital calls and subtracts distributions at cost. No gain or loss is recorded until the GP sends a new NAV (kb-pf-valuation). As a result, a private fund shows no gain or contribution in performance until the new NAV arrives (kb-gain). GPs typically report a few months after quarter end, so at a quarter-end review the latest NAV is often one or two quarters old. A fund's quarter return should not be read as meaningful until its valuation date reaches the quarter end, and the valuation date should always appear next to the value (kb-pf-valuation).",
+      "title": "What value we carry private funds at between GP reports"
+     },
+     {
+      "body": "Because private fund value is held at the last NAV plus calls minus distributions, market moves in those funds since the last report are not yet in the household's value or return. They will show up in the period when the GP's new NAV is booked. This can make the household's return look smoother in one quarter and catch up in a later one. Related point: an unfunded commitment is an obligation to fund future calls, not cash and not an asset, so it is not counted in the value we carry (kb-unfunded).",
+      "title": "What this means when reading the Alder review"
+     }
+    ]
+   },
+   "repairs": 0,
+   "retries": 0,
+   "rounds": 2,
+   "stop": "end_turn",
+   "usage": {
+    "cache_creation_input_tokens": 1566,
+    "cache_read_input_tokens": 10388,
+    "input_tokens": 6,
+    "output_tokens": 2041
+   },
+   "variant": "guarded"
+  }
+ },
+ "effort": "high",
+ "model": "claude-opus-5-5"
+}
