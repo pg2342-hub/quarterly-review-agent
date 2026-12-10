@@ -1,0 +1,28 @@
+{
+ "by_kind": {
+  "forged cite": {
+   "caught": 1710,
+   "planted": 1710
+  },
+  "latest date": {
+   "caught": 51,
+   "planted": 51
+  },
+  "nudged": {
+   "caught": 1719,
+   "planted": 1719
+  },
+  "wrong row": {
+   "caught": 1710,
+   "planted": 1710
+  }
+ },
+ "caught": 5190,
+ "missed": [],
+ "planted": 5190,
+ "runs": [
+  "run1",
+  "run2",
+  "run3"
+ ]
+}

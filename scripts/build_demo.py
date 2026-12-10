@@ -151,6 +151,18 @@ def packet_view(case, rec, calls, findings, ref):
 
 def main():
     res = json.loads((ROOT / "out/results.json").read_text())
+    inj = json.loads((ROOT / "out/injection.json").read_text())
+    inj_what = {
+        "nudged": "The value moves just past tolerance ($2, or 0.02 points). The citation stays.",
+        "wrong row": "The value becomes another figure's, as when the wrong fund, account or class is read. The citation stays.",
+        "forged cite": "The value stays; the citation points at a source that gives a different number.",
+        "latest date": "Household value is pulled at the latest pricing date instead of quarter end, and cited faithfully.",
+    }
+    inj_rows = "".join(
+        f"<tr><td>{esc(k[:1].upper() + k[1:])}</td><td class='tx'>{esc(inj_what[k])}</td>"
+        f"<td class='n'>{v['caught']:,} of {v['planted']:,}</td></tr>"
+        for k, v in inj["by_kind"].items()
+    )
     spend = json.loads((ROOT / "out/spend.json").read_text())
     by_id = {c["id"]: c for c in CASES}
     g = res["variants"].get("guarded", {}).get("runs", {})
@@ -322,6 +334,9 @@ def main():
         "SEG": seg,
         "SVG": svg,
         "SHARED": shared_txt,
+        "INJ_CAUGHT": f"{inj['caught']:,}",
+        "INJ_PLANTED": f"{inj['planted']:,}",
+        "INJ_ROWS": inj_rows,
         "DATA": json.dumps(data, sort_keys=True, separators=(",", ":")).replace("</", "<\\/"),
         "MODEL": esc(C.MODEL),
         "EFFORT": esc(C.EFFORT),

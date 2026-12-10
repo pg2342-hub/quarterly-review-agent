@@ -29,7 +29,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: assemble
         if: always()
-        run: python scripts/assemble.py
+        run: |
+          python scripts/assemble.py
+          python scripts/inject.py
       - name: demo page
         if: always() && hashFiles('scripts/build_demo.py') != ''
         run: python scripts/build_demo.py

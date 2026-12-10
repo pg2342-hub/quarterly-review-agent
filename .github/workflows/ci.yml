@@ -17,4 +17,5 @@ jobs:
       - name: code checks on the recorded runs (no API calls)
         run: |
           python scripts/assemble.py
+          python scripts/inject.py
           git diff --exit-code out/

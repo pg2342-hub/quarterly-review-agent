@@ -196,6 +196,11 @@
   {{SVG}}
   <div class="key"><span><i style="background:var(--ink)"></i>No citations or checks</span><span><i style="background:var(--green)"></i>Cited and checked</span></div>
 
+  <h2 id="planted">Planted errors</h2>
+  <p class="point">With few model mistakes to catch, I planted them. Every packet the checker cleared gets one error at a time, and the checker sees the changed packet. It caught {{INJ_CAUGHT}} of {{INJ_PLANTED}}.</p>
+  <div class="scroll"><table class="t"><thead><tr><th>Planted error</th><th>What changes</th><th>Caught</th></tr></thead><tbody>{{INJ_ROWS}}</tbody></table></div>
+  <p class="note">The latest-date error is cited faithfully, so re-deriving the citation cannot see it; the reference calculation catches it. That is why the checker does both.</p>
+
   <h2 id="holdsec">What the checker held</h2>
   <div class="scroll"><table class="t"><thead><tr><th>Run</th><th>Case</th><th>Reasons</th></tr></thead><tbody>{{HOLD_ROWS}}</tbody></table></div>
 
@@ -215,7 +220,7 @@
 </div>
 
 <aside class="side" aria-label="About this build">
-  <nav aria-label="On this page"><a href="#queue">The approval queue</a><a href="#runs">Run by run</a><a href="#traps">Where wrong numbers come from</a><a href="#holdsec">What the checker held</a><a href="#detail">Every case</a><a href="#how">How it works</a></nav>
+  <nav aria-label="On this page"><a href="#queue">The approval queue</a><a href="#runs">Run by run</a><a href="#traps">Where wrong numbers come from</a><a href="#planted">Planted errors</a><a href="#holdsec">What the checker held</a><a href="#detail">Every case</a><a href="#how">How it works</a></nav>
   <div><h3>Data</h3><p>The ten families, their people, trusts, LLCs, accounts and trades are synthetic and invented. Prices are real daily closes and dividends for {{N_TICKERS}} tickers (Yahoo Finance chart data, fetched {{PRICES_FETCHED}}). Private funds are real: {{CALPERS_N}} funds from CalPERS's Private Equity Program Fund Performance Review as of {{CALPERS_ASOF}} (fetched {{CALPERS_FETCHED}}), scaled to family-sized commitments. Calls and distributions after that date follow a documented schedule, not reported data. The platform is a stand-in: the real one has no public sandbox.</p></div>
   <div><h3>Cost</h3><p>All Claude calls for this page: {{COST_TOTAL}}, including the fix loop. Median per full review: {{MED_CALLS}} tool calls, {{MED_TOKENS}} output tokens, about {{MED_SECS}} minutes of batch time.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. The checker and tests need no key.</p><pre>pip install -r requirements.txt
