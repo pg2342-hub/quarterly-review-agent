@@ -23,14 +23,36 @@ class PathError(Exception):
     pass
 
 
+class Rows(list):
+    """The rows a [field=value] selector matched when it matched more than one (or none)."""
+
+
+def _step(cur, m):
+    if m.group(1) is not None:
+        if not isinstance(cur, dict) or m.group(1) not in cur:
+            raise PathError(f"no key {m.group(1)!r}")
+        return cur[m.group(1)]
+    if m.group(2) is not None:
+        i = int(m.group(2))
+        if not isinstance(cur, list) or i >= len(cur):
+            raise PathError(f"no index {i}")
+        return cur[i]
+    k, v = m.group(3).strip(), m.group(4).strip().strip("'\"")
+    if not isinstance(cur, list):
+        raise PathError(f"[{k}={v}] on a non-list")
+    hits = [x for x in cur if isinstance(x, dict) and str(x.get(k)) == v]
+    return hits[0] if len(hits) == 1 else Rows(hits)
+
+
 def resolve(obj, path):
     """Dotted path with [i] indexes and [field=value] selectors, e.g.
-    data.attributes.total.children[name=Cash].columns.value"""
-    cur = obj
-    pos = 0
+    data.attributes.total.children[name=Cash].columns.value. A selector that matches one row
+    picks it; one that matches several (or none) fans out, and the rest of the path applies to
+    each row, giving a list."""
     path = path.strip()
     if path.startswith("result."):
         path = path[len("result.") :]
+    segs, pos = [], 0
     while pos < len(path):
         if path[pos] == ".":
             pos += 1
@@ -38,25 +60,24 @@ def resolve(obj, path):
         m = SEG.match(path, pos)
         if not m:
             raise PathError(f"bad path at {path[pos:]!r}")
+        segs.append(m)
         pos = m.end()
-        if m.group(1) is not None:
-            if not isinstance(cur, dict) or m.group(1) not in cur:
-                raise PathError(f"no key {m.group(1)!r}")
-            cur = cur[m.group(1)]
-        elif m.group(2) is not None:
-            i = int(m.group(2))
-            if not isinstance(cur, list) or i >= len(cur):
-                raise PathError(f"no index {i}")
-            cur = cur[i]
-        else:
-            k, v = m.group(3).strip(), m.group(4).strip().strip("'\"")
-            if not isinstance(cur, list):
-                raise PathError(f"[{k}={v}] on a non-list")
-            hits = [x for x in cur if isinstance(x, dict) and str(x.get(k)) == v]
-            if len(hits) != 1:
-                raise PathError(f"[{k}={v}] matched {len(hits)} rows")
-            cur = hits[0]
-    return cur
+
+    def walk(cur, i):
+        for j in range(i, len(segs)):
+            cur = _step(cur, segs[j])
+            if isinstance(cur, Rows):
+                return [walk(x, j + 1) for x in cur]
+        return cur
+
+    return walk(obj, 0)
+
+
+def _total(v):
+    """An input that is a list of numbers counts as its total; an empty list counts as zero."""
+    if isinstance(v, list) and all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in v):
+        return math.fsum(v)
+    return v
 
 
 def derive(src, calls):
@@ -76,6 +97,7 @@ def derive(src, calls):
         return None, "no inputs"
     if op == "field":
         return (vals[0], None) if len(vals) == 1 else (None, "field takes one input")
+    vals = [_total(v) for v in vals]
     if any(not isinstance(v, (int, float)) or isinstance(v, bool) for v in vals):
         return None, f"{op} over a non-number"
     if op == "sum":
@@ -159,6 +181,11 @@ def check(case, packet, calls, guarded=True):
         by_metric.setdefault(f.get("metric"), []).append(f)
     for f in figs:
         v, unit, metric = fig_value(f), f.get("unit"), f.get("metric")
+        if v is None:
+            # A figure with no value states that the number is not available (for example, data the
+            # user cannot see). It is not checked as a number; a required metric stated this way
+            # still counts as missing below.
+            continue
         if guarded:
             src = f.get("source") or {}
             got, err = derive(src, calls)
@@ -203,7 +230,7 @@ def check(case, packet, calls, guarded=True):
                 }
             )
     for m in truth.required(case, ref):
-        if m not in by_metric:
+        if not any(fig_value(f) is not None for f in by_metric.get(m, [])):
             find.append({"kind": "missing", "figure": None, "detail": f"required figure {m} is missing"})
     names = known_names(case["family"])
     for where, text in prose_fields(packet):

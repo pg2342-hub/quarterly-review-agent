@@ -94,6 +94,16 @@ def test_path_resolution():
     assert checker.resolve(obj, "data.rows[1].v") == 2
     assert checker.resolve(obj, "data.rows[name=Cash].v") == 1
     assert checker.resolve(obj, "result.data.rows[name=US Equity].v") == 2
+    two = {"data": {"rows": [{"t": "call", "a": 1.5}, {"t": "call", "a": 2.0}, {"t": "dist", "a": 9.0}]}}
+    assert checker.resolve(two, "data.rows[t=call].a") == [1.5, 2.0]
+    assert checker.resolve(two, "data.rows[t=fee].a") == []
+    calls = {"t1": {"output": two}}
+    src = {
+        "op": "sub_floor0",
+        "inputs": [{"call": "t1", "path": "data.rows[t=call].a"}, {"call": "t1", "path": "data.rows[0].a"}],
+    }
+    assert checker.derive(src, calls) == (2.0, None)
+    assert checker.derive({"op": "sum", "inputs": [{"call": "t1", "path": "data.rows[t=fee].a"}]}, calls) == (0.0, None)
 
 
 def oracle_packet(case, double_count=False):

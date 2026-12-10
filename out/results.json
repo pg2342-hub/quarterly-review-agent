@@ -4461,37 +4461,11 @@
        "cost_usd": 0.1207,
        "draft_findings": null,
        "draft_wrong": null,
-       "findings": [
-        {
-         "detail": "calls_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f17",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "dists_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f18",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "unfunded_total: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f19",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "pe_value: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f20",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "upcoming_calls: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f22",
-         "kind": "wrong_number"
-        }
-       ],
+       "findings": [],
        "kind": "permission",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 0,
        "rounds": 6,
        "shipped": true,
@@ -4504,8 +4478,8 @@
         "input_tokens": 14,
         "output_tokens": 7574
        },
-       "wrong_numbers": 5,
-       "wrong_shipped": 5
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
       },
       "perm-hazel": {
        "batch_seconds": 534.9,
@@ -4513,42 +4487,11 @@
        "cost_usd": 0.1163,
        "draft_findings": null,
        "draft_wrong": null,
-       "findings": [
-        {
-         "detail": "calls_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f17",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "dists_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f18",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "unfunded_total: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f19",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "pe_value: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f20",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "upcoming_calls: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f22",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "cash_shortfall: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f24",
-         "kind": "wrong_number"
-        }
-       ],
+       "findings": [],
        "kind": "permission",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 0,
        "rounds": 5,
        "shipped": true,
@@ -4561,8 +4504,8 @@
         "input_tokens": 12,
         "output_tokens": 7485
        },
-       "wrong_numbers": 6,
-       "wrong_shipped": 6
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
       },
       "perm-juniper": {
        "batch_seconds": 534.9,
@@ -4570,42 +4513,11 @@
        "cost_usd": 0.1088,
        "draft_findings": null,
        "draft_wrong": null,
-       "findings": [
-        {
-         "detail": "calls_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f17",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "dists_q: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f18",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "unfunded_total: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f19",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "pe_value: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f20",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "upcoming_calls: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f22",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "cash_shortfall: packet says None (usd); the reference calculation gives 0.0 (usd)",
-         "figure": "f24",
-         "kind": "wrong_number"
-        }
-       ],
+       "findings": [],
        "kind": "permission",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 0,
        "rounds": 5,
        "shipped": true,
@@ -4618,8 +4530,8 @@
         "input_tokens": 12,
         "output_tokens": 7038
        },
-       "wrong_numbers": 6,
-       "wrong_shipped": 6
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
       },
       "std-alder": {
        "batch_seconds": 641.8,
@@ -4947,14 +4859,14 @@
      },
      "cost_usd": 2.8197,
      "held": 0,
-     "passed": 21,
+     "passed": 24,
      "shipped": 25,
      "uncited_prose_numbers": 1956,
      "wrong_in_drafts": null,
-     "wrong_shipped": 19
+     "wrong_shipped": 2
     }
    },
-   "wrong_shipped_total": 19
+   "wrong_shipped_total": 2
   },
   "guarded": {
    "runs": {
@@ -5224,57 +5136,16 @@
        "batch_seconds": 779.2,
        "case": "perm-birch",
        "cost_usd": 0.2487,
-       "draft_findings": 16,
-       "draft_wrong": 7,
-       "findings": [
-        {
-         "detail": "sub over a non-number",
-         "figure": "f15",
-         "kind": "bad_citation"
-        },
-        {
-         "detail": "sum over a non-number",
-         "figure": "f17",
-         "kind": "bad_citation"
-        },
-        {
-         "detail": "sum over a non-number",
-         "figure": "f18",
-         "kind": "bad_citation"
-        },
-        {
-         "detail": "sum over a non-number",
-         "figure": "f19",
-         "kind": "bad_citation"
-        },
-        {
-         "detail": "sum over a non-number",
-         "figure": "f20",
-         "kind": "bad_citation"
-        },
-        {
-         "detail": "alts_nav_as_of: packet says None (date); the cited source gives []",
-         "figure": "f21",
-         "kind": "cite_mismatch"
-        },
-        {
-         "detail": "sum over a non-number",
-         "figure": "f22",
-         "kind": "bad_citation"
-        },
-        {
-         "detail": "sub_floor0 over a non-number",
-         "figure": "f24",
-         "kind": "bad_citation"
-        }
-       ],
+       "draft_findings": 2,
+       "draft_wrong": 0,
+       "findings": [],
        "kind": "permission",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 1,
        "rounds": 7,
-       "shipped": false,
+       "shipped": true,
        "stop": "end_turn",
        "tool_calls": 14,
        "uncited_prose_numbers": 0,
@@ -5369,7 +5240,7 @@
        "batch_seconds": 840.6,
        "case": "std-birch",
        "cost_usd": 0.327,
-       "draft_findings": 2,
+       "draft_findings": 1,
        "draft_wrong": 0,
        "findings": [],
        "kind": "standard",
@@ -5475,20 +5346,14 @@
        "cost_usd": 0.339,
        "draft_findings": 5,
        "draft_wrong": 2,
-       "findings": [
-        {
-         "detail": "path 'data.activity[type=capital_call].amount' in t8: [type=capital_call] matched 2 rows",
-         "figure": "f25",
-         "kind": "bad_citation"
-        }
-       ],
+       "findings": [],
        "kind": "standard",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 1,
        "rounds": 9,
-       "shipped": false,
+       "shipped": true,
        "stop": "end_turn",
        "tool_calls": 19,
        "uncited_prose_numbers": 0,
@@ -5671,11 +5536,11 @@
       }
      },
      "cost_usd": 4.308,
-     "held": 4,
-     "passed": 21,
-     "shipped": 21,
+     "held": 2,
+     "passed": 23,
+     "shipped": 23,
      "uncited_prose_numbers": 0,
-     "wrong_in_drafts": 11,
+     "wrong_in_drafts": 4,
      "wrong_shipped": 0
     }
    },

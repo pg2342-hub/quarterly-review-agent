@@ -9,9 +9,9 @@ baseline,run1,nav-alder,question,True,True,0,0,0,47,,0,10,5,0.0792
 baseline,run1,nav-ginkgo,question,True,True,0,0,0,54,,0,8,4,0.0613
 baseline,run1,noact-dogwood,question,True,True,0,0,0,12,,0,7,4,0.0452
 baseline,run1,noact-elm,question,True,True,0,0,0,40,,0,11,6,0.1022
-baseline,run1,perm-birch,permission,True,False,5,5,0,87,,0,15,6,0.1207
-baseline,run1,perm-hazel,permission,True,False,6,6,0,105,,0,12,5,0.1163
-baseline,run1,perm-juniper,permission,True,False,6,6,0,85,,0,12,5,0.1088
+baseline,run1,perm-birch,permission,True,True,0,0,0,87,,0,15,6,0.1207
+baseline,run1,perm-hazel,permission,True,True,0,0,0,105,,0,12,5,0.1163
+baseline,run1,perm-juniper,permission,True,True,0,0,0,85,,0,12,5,0.1088
 baseline,run1,std-alder,standard,True,True,0,0,0,149,,0,16,6,0.1884
 baseline,run1,std-birch,standard,True,True,0,0,0,163,,0,16,6,0.1508
 baseline,run1,std-cedar,standard,True,True,0,0,0,115,,0,16,5,0.1838
@@ -34,7 +34,7 @@ guarded,run1,nav-alder,question,True,True,0,0,0,0,0,0,10,5,0.0958
 guarded,run1,nav-ginkgo,question,True,True,0,0,0,0,0,1,7,5,0.1193
 guarded,run1,noact-dogwood,question,True,True,0,0,0,0,0,0,5,4,0.041
 guarded,run1,noact-elm,question,True,True,0,0,0,0,0,0,7,4,0.0632
-guarded,run1,perm-birch,permission,False,False,0,0,0,0,7,1,14,7,0.2487
+guarded,run1,perm-birch,permission,True,True,0,0,0,0,0,1,14,7,0.2487
 guarded,run1,perm-hazel,permission,True,True,0,0,0,0,0,1,13,6,0.1937
 guarded,run1,perm-juniper,permission,True,True,0,0,0,0,0,1,14,7,0.2121
 guarded,run1,std-alder,standard,True,True,0,0,0,0,0,0,15,6,0.1928
@@ -42,7 +42,7 @@ guarded,run1,std-birch,standard,True,True,0,0,0,0,0,1,18,8,0.327
 guarded,run1,std-cedar,standard,True,True,0,0,0,0,0,0,17,6,0.2029
 guarded,run1,std-dogwood,standard,True,True,0,0,0,0,1,1,15,7,0.2979
 guarded,run1,std-elm,standard,True,True,0,0,0,0,0,0,17,6,0.2076
-guarded,run1,std-fir,standard,False,False,0,0,0,0,2,1,19,9,0.339
+guarded,run1,std-fir,standard,True,True,0,0,0,0,2,1,19,9,0.339
 guarded,run1,std-ginkgo,standard,True,True,0,0,0,0,0,1,14,7,0.3038
 guarded,run1,std-hazel,standard,True,True,0,0,0,0,0,0,14,5,0.1626
 guarded,run1,std-juniper,standard,True,True,0,0,0,0,0,1,13,6,0.2919

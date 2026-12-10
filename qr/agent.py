@@ -27,7 +27,7 @@ Report every number in a figure. Each figure has a metric key from this list, or
 - alloc_pct:<asset class>, drift_pp:<asset class> (allocation and allocation minus target, at quarter end; asset classes: US Equity, International Equity, Fixed Income, Real Assets, Private Equity, Cash)
 - calls_q, dists_q (private fund capital calls and distributions in the quarter), unfunded_total, pe_value (private fund value at quarter end), alts_nav_as_of (date of the private fund NAV), upcoming_calls (capital calls due in the 90 days after quarter end)
 - fund_calls_q:<fund name>, fund_dists_q:<fund name>, fund_value:<fund name> (one fund, name exactly as the platform gives it)
-- cash_available (cash at quarter end), cash_shortfall (upcoming calls minus cash, floored at zero)
+- cash_available (household cash at quarter end, all accounts the user can see), cash_shortfall (upcoming_calls minus cash_available, floored at zero). If one account pays the calls, show its cash as "other" as well.
 - top_mover_1, top_mover_2, top_mover_3 (the three securities with the largest absolute dollar gain or loss in the quarter, largest first; the label names the ticker)
 - entity_value:<entity name> (one entity's own view)
 A full quarterly review packet includes every metric in the first three bullets (alloc_pct for each asset class held, drift_pp for all six), plus the top movers. A specific question needs only the figures that answer it.
@@ -41,8 +41,9 @@ When you have what you need, reply with the packet as JSON only."""
 CITATIONS = """
 Every figure must carry its source so code can re-derive it:
 - Each tool result arrives as {"call_id": "t3", "result": {...}}. Cite it by call_id.
-- path points into "result": dotted keys, [i] list indexes, or [field=value] to pick a list row, e.g. data.attributes.total.children[name=Cash].columns.value or data.funds[fund=BOND III, LP].calls_in_period.
-- op "field" takes one input. "sum" adds inputs; "sub" is first minus second; "sub_floor0" is first minus second floored at zero; "div" is first over second. Use these when a figure is computed, never compute in your head.
+- path points into "result": dotted keys, [i] list indexes, or [field=value] to pick a list row, e.g. data.attributes.total.children[name=Cash].columns.value or data.funds[fund=BOND III, LP].calls_in_period. If [field=value] matches several rows (or none), the path gives a list, e.g. data.activity[type=capital_call].amount lists every call amount.
+- op "field" takes one input. "sum" adds inputs; "sub" is first minus second; "sub_floor0" is first minus second floored at zero; "div" is first over second. In these four ops an input that is a list of numbers counts as its total, and an empty list counts as zero, so a zero that comes from an empty list cites that list. Use these when a figure is computed, never compute in your head.
+- Use the listed metric key whenever a figure has that meaning (a shortfall is cash_shortfall, even if you also show the signed difference as "other"). A number you cannot get because the data is not visible goes in text with value null and needs no source.
 - value must equal what the source gives: dollars to the cent, percents to two decimals.
 In question_answer, sections, advisor_summary and open_questions, write numbers only as figure placeholders like {f3}. Digits may appear only in dates, years, quarter labels like Q3, and names. A checker re-derives every figure and rejects any number in the prose that is not a placeholder."""
 
