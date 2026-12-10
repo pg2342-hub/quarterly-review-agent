@@ -43,8 +43,8 @@
 .side pre{font-size:12px;margin:6px 0 0}
 .point{font-size:17px;max-width:40em;margin:0}
 .point b{font-weight:500}
-.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
-.seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
+.seg button{flex:none;white-space:nowrap;min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
 .seg button span{font-weight:400;opacity:.8}
 .seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
 .n{font-family:var(--mono);font-size:13px}
@@ -131,17 +131,25 @@
 .m.ok{background:var(--green-wash);color:var(--green);border-color:transparent}
 .m.held{border-color:var(--ink)}
 .m.crit{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.bars{width:100%;max-width:560px;height:auto;display:block;margin:8px 0 4px}
-.bars .bl{font:400 12px var(--sans);fill:var(--ink-2)}
-.bars .bn{font:500 11px var(--mono);fill:var(--ink);font-variant-numeric:tabular-nums}
-.bars .bb{fill:var(--ink)}
-.bars .bg{fill:var(--green)}
+.bars{max-width:560px;margin:8px 0 4px;display:grid;gap:10px}
+.brow{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center}
+.blab{font:400 13px/1.2 var(--sans);color:var(--ink-2);text-align:right}
+.bpair{display:grid;gap:3px}
+.bline{display:flex;align-items:center;gap:6px;height:11px}
+.bline i{display:block;height:10px;border-radius:2px;min-width:0}
+.bline b{font:500 11px var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
+.bars .bb{background:var(--ink)}
+.bars .bg{background:var(--green)}
+#cases .cid{display:none;font:500 12px var(--mono);color:var(--ink-2);margin-bottom:2px}
+@media (max-width:520px){#cases td:first-child,#cases th:first-child{display:none}#cases .cid{display:block}.brow{grid-template-columns:96px 1fr}.blab{font-size:12px}}
 .key{display:flex;gap:18px;font-size:13px;color:var(--ink-2);margin:4px 0 0}
 .key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
 .t{width:100%;border-collapse:collapse;font-size:14px}
 .t th{text-align:left;font:500 12px/1.3 var(--sans);color:var(--ink-2);border-bottom:1px solid var(--rule);padding:8px 10px 8px 0}
 .t td{border-bottom:1px solid var(--rule-soft);padding:10px 10px 10px 0;vertical-align:top}
 .scroll{overflow-x:auto}
+.t th.grp{color:var(--ink);border-bottom:1px solid var(--rule-soft)}
+.t td.n{white-space:nowrap}
 .flow{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .flow li{counter-increment:s;padding-left:34px;position:relative;font-size:15px}
 .flow li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:999px;border:1px solid var(--rule);display:grid;place-items:center;font:500 12px/1 var(--mono)}
@@ -155,14 +163,14 @@
 </div>
 
 <section class="verdict" aria-labelledby="verdict-h">
-  <div class="vhead"><h2 id="verdict-h">Same 25 cases, same model, {{N_RUNS}} runs</h2><p>Gate: <b>{{GATE}}</b></p></div>
+  <div class="vhead"><h2 id="verdict-h">Same 25 cases, same model</h2><p>Gate: <b>{{GATE}}</b></p></div>
   {{VERDICT}}
   <div class="legend"><span><i class="pass"></i>Cleared on every run</span><span><i class="fail"></i>Held or wrong on a run, nothing wrong shipped</span><span><i class="crit"></i>Shipped a wrong number</span><span>Each square is one case. Select one to read it.</span></div>
 </section>
 
 <div class="stats">
-  <div class="stat"><b>{{G_WRONG}}</b><span>wrong numbers reached the advisor with citations and checks ({{N_RUNS}} runs)</span></div>
-  <div class="stat"><b>{{B_WRONG}}</b><span>wrong numbers the same model shipped without them ({{B_RUNS}} runs)</span></div>
+  <div class="stat"><b>{{G_WRONG}}</b><span>wrong numbers reached the advisor with citations and checks ({{N_RUNS}})</span></div>
+  <div class="stat"><b>{{B_WRONG}}</b><span>wrong numbers the same model shipped without them ({{B_RUNS}})</span></div>
   <div class="stat"><b>{{G_HELD}}</b><span>packets held for the advisor, with the reasons listed</span></div>
   <div class="stat"><b>{{COST_CASE}}</b><span>per case on average (Message Batches, cached prompt)</span></div>
 </div>
@@ -180,11 +188,11 @@
   </div>
 
   <h2 id="runs">Run by run</h2>
-  <div class="scroll"><table class="t"><thead><tr><th>Run</th><th>Cleared</th><th>Held</th><th>Wrong in first drafts</th><th>Wrong shipped</th><th>Baseline cleared</th><th>Baseline wrong shipped</th><th>Baseline numbers with no source</th></tr></thead><tbody>{{RUN_ROWS}}</tbody></table></div>
-  <p class="note">A case clears when its packet reaches the approval queue with every required figure present and right. "Wrong in first drafts" counts what the checker caught before its one repair round. Baseline numbers with no source are digits written into the prose, which nobody can trace.</p>
+  <div class="scroll"><table class="t"><thead><tr><th></th><th colspan="4" class="grp">Cited and checked</th><th colspan="3" class="grp">No checks</th></tr><tr><th>Run</th><th>Cleared</th><th>Held</th><th>Caught in drafts</th><th>Wrong shipped</th><th>Cleared</th><th>Wrong shipped</th><th>Untraced numbers</th></tr></thead><tbody>{{RUN_ROWS}}</tbody></table></div>
+  <p class="note">A case clears when its packet reaches the approval queue with every required figure present and right. Caught in drafts counts wrong numbers the checker found before its one repair round. Untraced numbers are digits the unchecked version wrote into its prose, which nobody can trace back to a tool call.</p>
 
   <h2 id="traps">Where wrong numbers come from</h2>
-  <p class="point">Wrong numbers that would have reached the advisor's queue, by the trap each case is built around, summed over every run.</p>
+  <p class="point">Wrong numbers that would have reached the advisor's queue, by the trap each case is built around, summed over {{SHARED}}.</p>
   {{SVG}}
   <div class="key"><span><i style="background:var(--ink)"></i>No citations or checks</span><span><i style="background:var(--green)"></i>Cited and checked</span></div>
 

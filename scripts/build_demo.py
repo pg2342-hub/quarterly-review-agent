@@ -38,6 +38,10 @@ TRAP_GROUP = {
 }
 
 
+def runs_txt(n):
+    return f"{n} run" if n == 1 else f"{n} runs"
+
+
 def esc(s):
     return html.escape(str(s), quote=True)
 
@@ -183,7 +187,7 @@ def main():
         rows.append(
             f'<div class="vrow"><div class="vwho"><b>{esc(name)}</b><span>{esc(sub)}</span></div>'
             f'<div class="strip" role="group" aria-label="{esc(name)}: every case">{cells}</div>'
-            f'<div class="vscore"><b>{cleared}</b><span>of 25 cleared on all {len(vruns)} runs<br>'
+            f'<div class="vscore"><b>{cleared}</b><span>of 25 cleared on {"every one of " + str(len(vruns)) + " runs" if len(vruns) > 1 else "its one run"}<br>'
             f"{wrong} wrong number{'s' if wrong != 1 else ''} shipped</span></div>"
             f'<span class="gate {"go" if go else "nogo"}">{"GO" if go else "NO-GO"}</span></div>'
         )
@@ -192,7 +196,7 @@ def main():
     # Per-run table.
     run_rows = []
     for k in runs:
-        a, b = g[k], bl.get(k, {})
+        a, b = g[k], bl.get(k, {"passed": "not run", "wrong_shipped": "", "uncited_prose_numbers": ""})
         run_rows.append(
             f"<tr><td class='n'>{esc(k.replace('run', 'Run '))}</td><td class='n'>{a['passed']}</td><td class='n'>{a['held']}</td>"
             f"<td class='n'>{a['wrong_in_drafts']}</td><td class='n'>{a['wrong_shipped']}</td>"
@@ -223,9 +227,10 @@ def main():
                 holds.append((k, cid, reasons))
     groups = list(TRAP_GROUP.values())
     wrong_by = {gname: [0, 0] for gname in groups}
+    shared = [k for k in runs if k in bl]
     for vi, vruns in enumerate((bl, g)):
-        for r in vruns.values():
-            for cid, s in r["cases"].items():
+        for k in shared:
+            for cid, s in vruns[k]["cases"].items():
                 wrong_by[TRAP_GROUP[cid.split("-")[0]]][vi] += s["wrong_shipped"]
 
     # Every case.
@@ -248,7 +253,7 @@ def main():
         tier = c["id"].split("-")[0]
         case_rows.append(
             f'<tr id="case-{c["id"]}" data-tier="{tier}"><td class="n">{esc(c["id"])}</td>'
-            f'<td class="tx">{esc(c["question"])}<div class="ch">{esc(c.get("trap") or "No trap: a full review.")}</div></td>'
+            f'<td class="tx"><span class="cid">{esc(c["id"])}</span>{esc(c["question"])}<div class="ch">{esc(c.get("trap") or "No trap: a full review.")}</div></td>'
             f"<td>{''.join(mark(s, True) for s in gres)}</td><td>{''.join(mark(s, False) for s in bres)}</td></tr>"
         )
     seg_counts = {}
@@ -264,22 +269,20 @@ def main():
 
     # Signature visual: wrong numbers that would reach the advisor's queue, by trap, both setups, to scale.
     mx = max([1] + [max(v) for v in wrong_by.values()])
-    bar_w, rowh, lab = 300, 30, 150
-    svg = [
-        f'<svg viewBox="0 0 {lab + bar_w + 60} {len(groups) * rowh + 26}" role="img" aria-label="Wrong numbers shipped by trap, both setups" class="bars">'
-    ]
-    for i, gname in enumerate(groups):
-        y = i * rowh + 8
+    rows_ = []
+    for gname in groups:
         b_, g_ = wrong_by[gname]
-        svg.append(f'<text x="{lab - 10}" y="{y + 14}" text-anchor="end" class="bl">{esc(gname)}</text>')
-        wb = bar_w * b_ / mx
-        wg = bar_w * g_ / mx
-        svg.append(f'<rect x="{lab}" y="{y + 2}" width="{wb:.1f}" height="10" rx="2" class="bb"/>')
-        svg.append(f'<text x="{lab + wb + 6:.1f}" y="{y + 11}" class="bn">{b_}</text>')
-        svg.append(f'<rect x="{lab}" y="{y + 14}" width="{max(wg, 0):.1f}" height="10" rx="2" class="bg"/>')
-        svg.append(f'<text x="{lab + wg + 6:.1f}" y="{y + 23}" class="bn">{g_}</text>')
-    svg.append("</svg>")
-    svg = "".join(svg)
+        rows_.append(
+            f'<div class="brow"><span class="blab">{esc(gname)}</span><div class="bpair">'
+            f'<div class="bline"><i class="bb" style="width:{100 * b_ / mx:.1f}%"></i><b>{b_}</b></div>'
+            f'<div class="bline"><i class="bg" style="width:{100 * g_ / mx:.1f}%"></i><b>{g_}</b></div></div></div>'
+        )
+    svg = (
+        '<div class="bars" role="img" aria-label="Wrong numbers shipped by trap, both setups">'
+        + "".join(rows_)
+        + "</div>"
+    )
+    shared_txt = "run 1" if len(shared) == 1 else f"the {len(shared)} runs both versions made"
 
     hold_rows = (
         "".join(
@@ -318,15 +321,16 @@ def main():
         "CASE_ROWS": "".join(case_rows),
         "SEG": seg,
         "SVG": svg,
+        "SHARED": shared_txt,
         "DATA": json.dumps(data, sort_keys=True, separators=(",", ":")).replace("</", "<\\/"),
         "MODEL": esc(C.MODEL),
         "EFFORT": esc(C.EFFORT),
         "G_WRONG": str(gsum["wrong_shipped"]),
         "B_WRONG": str(gsum["bl_wrong"]),
-        "B_RUNS": str(gsum["bl_runs"]),
+        "B_RUNS": runs_txt(gsum["bl_runs"]),
         "G_HELD": str(gsum["held"]),
         "G_DRAFT_WRONG": str(gsum["draft_wrong"]),
-        "N_RUNS": str(len(runs)),
+        "N_RUNS": runs_txt(len(runs)),
         "COST_TOTAL": f"${spend.get('api_spend_all_runs_usd', spend['total_usd']):,.2f}",
         "COST_RECORDED": f"${spend['total_usd']:,.2f}",
         "COST_CASE": f"${per_case:,.2f}",

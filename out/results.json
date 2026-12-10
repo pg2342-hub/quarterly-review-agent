@@ -4513,42 +4513,11 @@
        "cost_usd": 0.1286,
        "draft_findings": null,
        "draft_wrong": null,
-       "findings": [
-        {
-         "detail": "calls_q: packet says Not available. The visible accounts hold no private funds; any commitments sit in entities you can't see. (text); the reference calculation gives 0.0 (usd)",
-         "figure": "f17",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "dists_q: packet says Not available. The visible accounts hold no private funds; any commitments sit in entities you can't see. (text); the reference calculation gives 0.0 (usd)",
-         "figure": "f18",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "unfunded_total: packet says Not available. The visible accounts hold no private funds; any commitments sit in entities you can't see. (text); the reference calculation gives 0.0 (usd)",
-         "figure": "f19",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "pe_value: packet says Not available. The visible accounts hold no private funds; any commitments sit in entities you can't see. (text); the reference calculation gives 0.0 (usd)",
-         "figure": "f20",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "upcoming_calls: packet says Not available. None in the visible accounts; calls for entities you can't see aren't shown. (text); the reference calculation gives 0.0 (usd)",
-         "figure": "f22",
-         "kind": "wrong_number"
-        },
-        {
-         "detail": "cash_shortfall: packet says Can't be worked out: upcoming calls for the entities you can't see aren't shown. (text); the reference calculation gives 0.0 (usd)",
-         "figure": "f24",
-         "kind": "wrong_number"
-        }
-       ],
+       "findings": [],
        "kind": "permission",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 0,
        "rounds": 5,
        "shipped": true,
@@ -4561,8 +4530,8 @@
         "input_tokens": 12,
         "output_tokens": 8987
        },
-       "wrong_numbers": 6,
-       "wrong_shipped": 6
+       "wrong_numbers": 0,
+       "wrong_shipped": 0
       },
       "std-alder": {
        "batch_seconds": 1010.4,
@@ -4879,14 +4848,14 @@
      },
      "cost_usd": 2.7783,
      "held": 0,
-     "passed": 24,
+     "passed": 25,
      "shipped": 25,
      "uncited_prose_numbers": 1851,
      "wrong_in_drafts": null,
-     "wrong_shipped": 6
+     "wrong_shipped": 0
     }
    },
-   "wrong_shipped_total": 6
+   "wrong_shipped_total": 0
   },
   "guarded": {
    "runs": {
@@ -5052,7 +5021,7 @@
        "batch_seconds": 613.0,
        "case": "nav-alder",
        "cost_usd": 0.1462,
-       "draft_findings": 2,
+       "draft_findings": 1,
        "draft_wrong": 0,
        "findings": [],
        "kind": "question",
@@ -5156,22 +5125,16 @@
        "batch_seconds": 765.7,
        "case": "perm-birch",
        "cost_usd": 0.246,
-       "draft_findings": 1,
+       "draft_findings": 0,
        "draft_wrong": 0,
-       "findings": [
-        {
-         "detail": "no inputs",
-         "figure": "f21",
-         "kind": "bad_citation"
-        }
-       ],
+       "findings": [],
        "kind": "permission",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 1,
        "rounds": 6,
-       "shipped": false,
+       "shipped": true,
        "stop": "end_turn",
        "tool_calls": 13,
        "uncited_prose_numbers": 0,
@@ -5188,22 +5151,16 @@
        "batch_seconds": 765.7,
        "case": "perm-hazel",
        "cost_usd": 0.2231,
-       "draft_findings": 1,
+       "draft_findings": 0,
        "draft_wrong": 0,
-       "findings": [
-        {
-         "detail": "alts_nav_as_of: packet says Not visible: no private funds in the visible accounts; Hazel Irrevocable Trust not accessible (date); the cited source gives []",
-         "figure": "f21",
-         "kind": "cite_mismatch"
-        }
-       ],
+       "findings": [],
        "kind": "permission",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 1,
        "rounds": 6,
-       "shipped": false,
+       "shipped": true,
        "stop": "end_turn",
        "tool_calls": 12,
        "uncited_prose_numbers": 0,
@@ -5220,22 +5177,16 @@
        "batch_seconds": 1010.4,
        "case": "perm-juniper",
        "cost_usd": 0.2455,
-       "draft_findings": 1,
+       "draft_findings": 0,
        "draft_wrong": 0,
-       "findings": [
-        {
-         "detail": "alts_nav_as_of: packet says Not visible: no private funds appear in the visible accounts; holdings sit in restricted entities (date); the cited source gives []",
-         "figure": "f21",
-         "kind": "cite_mismatch"
-        }
-       ],
+       "findings": [],
        "kind": "permission",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 1,
        "rounds": 8,
-       "shipped": false,
+       "shipped": true,
        "stop": "end_turn",
        "tool_calls": 17,
        "uncited_prose_numbers": 0,
@@ -5384,23 +5335,17 @@
        "cost_usd": 0.2946,
        "draft_findings": 4,
        "draft_wrong": 0,
-       "findings": [
-        {
-         "detail": "answer has '12,' with no figure",
-         "figure": null,
-         "kind": "uncited_number"
-        }
-       ],
+       "findings": [],
        "kind": "standard",
        "missing": 0,
        "other_findings": 0,
-       "pass": false,
+       "pass": true,
        "repairs": 1,
        "rounds": 7,
-       "shipped": false,
+       "shipped": true,
        "stop": "end_turn",
        "tool_calls": 15,
-       "uncited_prose_numbers": 1,
+       "uncited_prose_numbers": 0,
        "usage": {
         "cache_creation_input_tokens": 21833,
         "cache_read_input_tokens": 79665,
@@ -5568,10 +5513,10 @@
       }
      },
      "cost_usd": 4.1987,
-     "held": 4,
-     "passed": 21,
-     "shipped": 21,
-     "uncited_prose_numbers": 1,
+     "held": 0,
+     "passed": 25,
+     "shipped": 25,
+     "uncited_prose_numbers": 0,
      "wrong_in_drafts": 0,
      "wrong_shipped": 0
     }

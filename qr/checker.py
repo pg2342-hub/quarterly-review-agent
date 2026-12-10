@@ -124,8 +124,16 @@ def same(fig_value, unit, ref, ref_unit):
     return False
 
 
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
 def fig_value(f):
-    return f.get("text") if f.get("unit") in ("date", "text") else f.get("value")
+    """The figure's stated value, or None when it states the number is not available: value null and
+    no date in the text (a reason in words, as for data the signed-in user cannot see)."""
+    if f.get("value") is not None:
+        return f.get("value")
+    text = (f.get("text") or "").strip()
+    return text if f.get("unit") == "date" and DATE.match(text) else None
 
 
 def known_names(family):
@@ -138,6 +146,7 @@ def known_names(family):
 
 ALLOWED = [
     re.compile(r"\b\d{4}-\d{2}-\d{2}\b"),
+    re.compile(r"\b(19|20)\d{2}-(0[1-9]|1[0-2])\b"),
     re.compile(
         r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+\d{4})?\b"
     ),
