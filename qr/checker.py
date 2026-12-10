@@ -117,7 +117,7 @@ def known_names(family):
 ALLOWED = [
     re.compile(r"\b\d{4}-\d{2}-\d{2}\b"),
     re.compile(
-        r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+\d{4}\b"
+        r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+\d{4})?\b"
     ),
     re.compile(r"\b\d{1,2}/\d{1,2}(/\d{2,4})?\b"),
     re.compile(r"\bQ[1-4]\b"),

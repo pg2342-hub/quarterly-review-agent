@@ -4211,7 +4211,7 @@
        "shipped": true,
        "stop": "end_turn",
        "tool_calls": 11,
-       "uncited_prose_numbers": 49,
+       "uncited_prose_numbers": 47,
        "usage": {
         "cache_creation_input_tokens": 6095,
         "cache_read_input_tokens": 48753,
@@ -4252,7 +4252,7 @@
      "held": 0,
      "passed": 2,
      "shipped": 2,
-     "uncited_prose_numbers": 59,
+     "uncited_prose_numbers": 57,
      "wrong_in_drafts": null,
      "wrong_shipped": 0
     }
@@ -4267,7 +4267,7 @@
        "batch_seconds": 580.6,
        "case": "dc-cedar",
        "cost_usd": 0.1259,
-       "draft_findings": 2,
+       "draft_findings": 0,
        "draft_wrong": 0,
        "findings": [],
        "kind": "question",
